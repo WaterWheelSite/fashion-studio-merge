@@ -1,0 +1,3387 @@
+{
+ "schema": "fsm-commission/1",
+ "generated": "2026-12-30",
+ "rules": {
+  "sockets": [
+   "garment",
+   "accessory",
+   "keepsake"
+  ],
+  "socket_match": "exact aura set equality and exact kind",
+  "fail_condition": "none - wrong pairs return their items with no cost",
+  "hints": "free, unlimited, three tiers generated from the canonical solution"
+ },
+ "commissions": [
+  {
+   "id": "CMS-01-01",
+   "n": 1,
+   "chapter": "CH-01",
+   "title": "The Apprentice's Apron",
+   "type": "tutorial",
+   "tier": "TUTORIAL",
+   "customer": "CAST-01",
+   "brief": "Grandma's letter: “Wear something of your own at the studio door. Something that blooms, and something warm.”",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "BLOOM"
+     ],
+     "aura_names": "Bloom",
+     "clue": "“Make it bloom when I open the studio door.”",
+     "solution_item": "ITM-051",
+     "solution_name": "Blossom Apron"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "EMBER"
+     ],
+     "aura_names": "Ember",
+     "clue": "“And keep my thimble close, warm as her hand.”",
+     "solution_item": "ITM-052",
+     "solution_name": "Thimble-Warm Scarf"
+    },
+    "keepsake": {
+     "item": "ITM-027",
+     "name": "Grandma's Sewing Thimble",
+     "clue": "Pin Grandma's sewing thimble in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-120",
+   "outfit_name": "Apprentice's Apron",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-027"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Grandma's Sewing Thimble"
+   ],
+   "new_bases": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-001",
+     "shape": "TAILOR",
+     "a": "ITM-003",
+     "b": "ITM-012",
+     "result": "ITM-051",
+     "text": "Mulberry Silk + Lace Trim = Blossom Apron"
+    },
+    {
+     "recipe": "RCP-002",
+     "shape": "SCARF",
+     "a": "ITM-002",
+     "b": "ITM-027",
+     "result": "ITM-052",
+     "text": "Lambswool + Grandma's Sewing Thimble = Thimble-Warm Scarf"
+    }
+   ],
+   "discoveries": [
+    "ITM-051",
+    "ITM-052",
+    "ITM-120"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Bloom. Accessory socket wants exactly Ember. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: tailor Mulberry Silk with a trim that carries Bloom.",
+     "Step 2: fold Lambswool with the keepsake (Ember).",
+     "Dress the mannequin: Blossom Apron in the garment socket, Thimble-Warm Scarf in the accessory socket, Grandma's Sewing Thimble in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Mulberry Silk + Lace Trim = Blossom Apron.",
+     "Weave Lambswool + Grandma's Sewing Thimble = Thimble-Warm Scarf.",
+     "Place Blossom Apron + Thimble-Warm Scarf + Grandma's Sewing Thimble on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Tailor a garment from one cloth and one trim. Fold a cloth with a keepsake to make an accessory.",
+   "expected_time_s": 180,
+   "reward_base_sparks": 30,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-002",
+    "outro": "STB-003"
+   }
+  },
+  {
+   "id": "CMS-01-02",
+   "n": 2,
+   "chapter": "CH-01",
+   "title": "The Postman's Raincloak",
+   "type": "standard",
+   "tier": "EASY",
+   "customer": "CAST-08",
+   "brief": "Mr. Pell walked the harbour mail route for forty years. He wants a coat that keeps the sea-storm out and the letters warm.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "EMBER",
+      "TIDE"
+     ],
+     "aura_names": "Ember + Tide",
+     "clue": "“Salt outside, warm letters inside - storm and ember together.”",
+     "solution_item": "ITM-054",
+     "solution_name": "Harbour Postman's Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "TIDE"
+     ],
+     "aura_names": "Tide",
+     "clue": "“Something to carry the last post - a pouch of the tide.”",
+     "solution_item": "ITM-055",
+     "solution_name": "Postmark Pouch"
+    },
+    "keepsake": {
+     "item": "ITM-028",
+     "name": "First-Day Harbour Stamp",
+     "clue": "Pin his first-day harbour stamp in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-121",
+   "outfit_name": "Harbour Postman",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-028"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "First-Day Harbour Stamp"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-003",
+     "shape": "BLEND",
+     "a": "ITM-004",
+     "b": "ITM-002",
+     "result": "ITM-053",
+     "text": "Sailcloth + Lambswool = Storm-Sail Cloth"
+    },
+    {
+     "recipe": "RCP-004",
+     "shape": "TAILOR",
+     "a": "ITM-053",
+     "b": "ITM-013",
+     "result": "ITM-054",
+     "text": "Storm-Sail Cloth + Sail Thread = Harbour Postman's Coat"
+    },
+    {
+     "recipe": "RCP-005",
+     "shape": "SCARF",
+     "a": "ITM-004",
+     "b": "ITM-028",
+     "result": "ITM-055",
+     "text": "Sailcloth + First-Day Harbour Stamp = Postmark Pouch"
+    }
+   ],
+   "discoveries": [
+    "ITM-053",
+    "ITM-054",
+    "ITM-055",
+    "ITM-121"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Ember + Tide. Accessory socket wants exactly Tide. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Sailcloth with a cloth that carries Ember.",
+     "Step 2: tailor Storm-Sail Cloth with a trim that carries Tide.",
+     "Step 3: fold Sailcloth with the keepsake (Tide).",
+     "Dress the mannequin: Harbour Postman's Coat in the garment socket, Postmark Pouch in the accessory socket, First-Day Harbour Stamp in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Sailcloth + Lambswool = Storm-Sail Cloth.",
+     "Weave Storm-Sail Cloth + Sail Thread = Harbour Postman's Coat.",
+     "Weave Sailcloth + First-Day Harbour Stamp = Postmark Pouch.",
+     "Place Harbour Postman's Coat + Postmark Pouch + First-Day Harbour Stamp on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Blend two cloths to make a new cloth that remembers both.",
+   "expected_time_s": 240,
+   "reward_base_sparks": 30,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-004",
+    "outro": "STB-005"
+   }
+  },
+  {
+   "id": "CMS-01-03",
+   "n": 3,
+   "chapter": "CH-01",
+   "title": "The Retired Pilot",
+   "type": "standard",
+   "tier": "EASY",
+   "customer": "CAST-03",
+   "brief": "Captain Tavi misses the sky. He wants an outfit that remembers open air and the warm hum of an engine.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "SKY",
+      "EMBER"
+     ],
+     "aura_names": "Sky + Ember",
+     "clue": "“Sky and ember - the cold blue above and the warm engine behind me.”",
+     "solution_item": "ITM-057",
+     "solution_name": "Flight Jacket"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "SKY"
+     ],
+     "aura_names": "Sky",
+     "clue": "“And something that flutters like my scarf in the wind - sky alone.”",
+     "solution_item": "ITM-058",
+     "solution_name": "Windblown Scarf"
+    },
+    "keepsake": {
+     "item": "ITM-029",
+     "name": "First-Solo Wing Pin",
+     "clue": "Pin his first-solo wing pin in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-122",
+   "outfit_name": "Skybound Aviator",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-029"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "First-Solo Wing Pin"
+   ],
+   "new_bases": [
+    "ITM-014",
+    "ITM-015"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-006",
+     "shape": "BLEND",
+     "a": "ITM-001",
+     "b": "ITM-002",
+     "result": "ITM-056",
+     "text": "Homespun Linen + Lambswool = Aviator Twill"
+    },
+    {
+     "recipe": "RCP-007",
+     "shape": "TAILOR",
+     "a": "ITM-056",
+     "b": "ITM-015",
+     "result": "ITM-057",
+     "text": "Aviator Twill + Leather Cord = Flight Jacket"
+    },
+    {
+     "recipe": "RCP-008",
+     "shape": "ADORN",
+     "a": "ITM-014",
+     "b": "ITM-010",
+     "result": "ITM-058",
+     "text": "Feather Trim + Ribbon = Windblown Scarf"
+    }
+   ],
+   "discoveries": [
+    "ITM-056",
+    "ITM-057",
+    "ITM-058",
+    "ITM-122"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Sky + Ember. Accessory socket wants exactly Sky. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Homespun Linen with a cloth that carries Ember.",
+     "Step 2: tailor Aviator Twill with a trim that carries Ember.",
+     "Step 3: adorn Feather Trim with a trim that carries Sky.",
+     "Dress the mannequin: Flight Jacket in the garment socket, Windblown Scarf in the accessory socket, First-Solo Wing Pin in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Homespun Linen + Lambswool = Aviator Twill.",
+     "Weave Aviator Twill + Leather Cord = Flight Jacket.",
+     "Weave Feather Trim + Ribbon = Windblown Scarf.",
+     "Place Flight Jacket + Windblown Scarf + First-Solo Wing Pin on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Grandma's note: 'The linen that hung on the rooftop line and the wool warm as a stove make a cloth that remembers both.'",
+   "expected_time_s": 240,
+   "reward_base_sparks": 30,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-006",
+    "outro": "STB-007"
+   }
+  },
+  {
+   "id": "CMS-01-04",
+   "n": 4,
+   "chapter": "CH-01",
+   "title": "The Flower-Seller's Festival Dress",
+   "type": "standard",
+   "tier": "EASY",
+   "customer": "CAST-09",
+   "brief": "Miss Marigold wants a dress for the first market day since the grey rain: 'like the first garden after winter'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "BLOOM",
+      "TIDE"
+     ],
+     "aura_names": "Bloom + Tide",
+     "clue": "“Morning dew on a garden - bloom and tide together.”",
+     "solution_item": "ITM-060",
+     "solution_name": "Market-Day Dress"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "BLOOM"
+     ],
+     "aura_names": "Bloom",
+     "clue": "“And a little flower for my lapel - bloom alone.”",
+     "solution_item": "ITM-061",
+     "solution_name": "Petal Brooch"
+    },
+    "keepsake": {
+     "item": "ITM-030",
+     "name": "Pressed Marigold",
+     "clue": "Pin her pressed marigold in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-123",
+   "outfit_name": "Marigold Market Dress",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-030"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Pressed Marigold"
+   ],
+   "new_bases": [
+    "ITM-016",
+    "ITM-017"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-009",
+     "shape": "BLEND",
+     "a": "ITM-003",
+     "b": "ITM-004",
+     "result": "ITM-059",
+     "text": "Mulberry Silk + Sailcloth = Garden-Dew Silk"
+    },
+    {
+     "recipe": "RCP-010",
+     "shape": "TAILOR",
+     "a": "ITM-059",
+     "b": "ITM-012",
+     "result": "ITM-060",
+     "text": "Garden-Dew Silk + Lace Trim = Market-Day Dress"
+    },
+    {
+     "recipe": "RCP-011",
+     "shape": "ADORN",
+     "a": "ITM-016",
+     "b": "ITM-012",
+     "result": "ITM-061",
+     "text": "Petal Button + Lace Trim = Petal Brooch"
+    }
+   ],
+   "discoveries": [
+    "ITM-059",
+    "ITM-060",
+    "ITM-061",
+    "ITM-123"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Bloom + Tide. Accessory socket wants exactly Bloom. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Mulberry Silk with a cloth that carries Tide.",
+     "Step 2: tailor Garden-Dew Silk with a trim that carries Bloom.",
+     "Step 3: adorn Petal Button with a trim that carries Bloom.",
+     "Dress the mannequin: Market-Day Dress in the garment socket, Petal Brooch in the accessory socket, Pressed Marigold in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Mulberry Silk + Sailcloth = Garden-Dew Silk.",
+     "Weave Garden-Dew Silk + Lace Trim = Market-Day Dress.",
+     "Weave Petal Button + Lace Trim = Petal Brooch.",
+     "Place Market-Day Dress + Petal Brooch + Pressed Marigold on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Two trims that share a colour make an accessory.",
+   "expected_time_s": 240,
+   "reward_base_sparks": 30,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-008",
+    "outro": "STB-009"
+   }
+  },
+  {
+   "id": "CMS-01-05",
+   "n": 5,
+   "chapter": "CH-01",
+   "title": "The Ferrywoman's Greatcoat",
+   "type": "standard",
+   "tier": "EASY",
+   "customer": "CAST-10",
+   "brief": "Captain Maren runs the Veloria ferry. She wants a coat for the first colour cruise: 'sky on open water'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "SKY",
+      "TIDE"
+     ],
+     "aura_names": "Sky + Tide",
+     "clue": "“Sky on open water - sky and tide together.”",
+     "solution_item": "ITM-063",
+     "solution_name": "Ferrywoman's Greatcoat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "SKY",
+      "TIDE"
+     ],
+     "aura_names": "Sky + Tide",
+     "clue": "“A knot of harbour pearls and a gull's feather - sky and tide.”",
+     "solution_item": "ITM-064",
+     "solution_name": "Gull-Feather Pin"
+    },
+    "keepsake": {
+     "item": "ITM-031",
+     "name": "Ferry-Bell Token",
+     "clue": "Pin her ferry-bell token in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-124",
+   "outfit_name": "Harbour Ferrywoman",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-031"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Ferry-Bell Token"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-012",
+     "shape": "BLEND",
+     "a": "ITM-004",
+     "b": "ITM-001",
+     "result": "ITM-062",
+     "text": "Sailcloth + Homespun Linen = Sea-Breeze Cloth"
+    },
+    {
+     "recipe": "RCP-013",
+     "shape": "TAILOR",
+     "a": "ITM-062",
+     "b": "ITM-013",
+     "result": "ITM-063",
+     "text": "Sea-Breeze Cloth + Sail Thread = Ferrywoman's Greatcoat"
+    },
+    {
+     "recipe": "RCP-014",
+     "shape": "ADORN",
+     "a": "ITM-017",
+     "b": "ITM-014",
+     "result": "ITM-064",
+     "text": "Pearl Button + Feather Trim = Gull-Feather Pin"
+    }
+   ],
+   "discoveries": [
+    "ITM-062",
+    "ITM-063",
+    "ITM-064",
+    "ITM-124"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Sky + Tide. Accessory socket wants exactly Sky + Tide. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Sailcloth with a cloth that carries Sky.",
+     "Step 2: tailor Sea-Breeze Cloth with a trim that carries Tide.",
+     "Step 3: adorn Pearl Button with a trim that carries Sky.",
+     "Dress the mannequin: Ferrywoman's Greatcoat in the garment socket, Gull-Feather Pin in the accessory socket, Ferry-Bell Token in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Sailcloth + Homespun Linen = Sea-Breeze Cloth.",
+     "Weave Sea-Breeze Cloth + Sail Thread = Ferrywoman's Greatcoat.",
+     "Weave Pearl Button + Feather Trim = Gull-Feather Pin.",
+     "Place Ferrywoman's Greatcoat + Gull-Feather Pin + Ferry-Bell Token on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "A trim only has to fit inside the colour pair - one of its colours can repeat.",
+   "expected_time_s": 240,
+   "reward_base_sparks": 30,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-010",
+    "outro": "STB-011"
+   }
+  },
+  {
+   "id": "CMS-01-06",
+   "n": 6,
+   "chapter": "CH-01",
+   "title": "The Lantern-Maker's Festival Cape",
+   "type": "story",
+   "tier": "EASY",
+   "customer": "CAST-11",
+   "brief": "Master Odo is lighting the Colour Lanterns for the first time in years. He wants a cape of 'a warm hearth with a garden beside it'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "EMBER",
+      "BLOOM"
+     ],
+     "aura_names": "Ember + Bloom",
+     "clue": "“A warm hearth with a garden beside it - ember and bloom.”",
+     "solution_item": "ITM-066",
+     "solution_name": "Lantern-Festival Cape"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "SKY",
+      "EMBER"
+     ],
+     "aura_names": "Sky + Ember",
+     "clue": "“And a spark that wants to rise into the night - ember and sky.”",
+     "solution_item": "ITM-067",
+     "solution_name": "Flame-Feather Charm"
+    },
+    "keepsake": {
+     "item": "ITM-032",
+     "name": "First Lantern Wick",
+     "clue": "Pin his first lantern wick in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-125",
+   "outfit_name": "Colour-Lantern Cape",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-032"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "First Lantern Wick"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-015",
+     "shape": "BLEND",
+     "a": "ITM-002",
+     "b": "ITM-003",
+     "result": "ITM-065",
+     "text": "Lambswool + Mulberry Silk = Hearth-Garden Wool"
+    },
+    {
+     "recipe": "RCP-016",
+     "shape": "TAILOR",
+     "a": "ITM-065",
+     "b": "ITM-012",
+     "result": "ITM-066",
+     "text": "Hearth-Garden Wool + Lace Trim = Lantern-Festival Cape"
+    },
+    {
+     "recipe": "RCP-017",
+     "shape": "ADORN",
+     "a": "ITM-015",
+     "b": "ITM-014",
+     "result": "ITM-067",
+     "text": "Leather Cord + Feather Trim = Flame-Feather Charm"
+    }
+   ],
+   "discoveries": [
+    "ITM-065",
+    "ITM-066",
+    "ITM-067",
+    "ITM-125"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Ember + Bloom. Accessory socket wants exactly Sky + Ember. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Lambswool with a cloth that carries Bloom.",
+     "Step 2: tailor Hearth-Garden Wool with a trim that carries Bloom.",
+     "Step 3: adorn Leather Cord with a trim that carries Sky.",
+     "Dress the mannequin: Lantern-Festival Cape in the garment socket, Flame-Feather Charm in the accessory socket, First Lantern Wick in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Lambswool + Mulberry Silk = Hearth-Garden Wool.",
+     "Weave Hearth-Garden Wool + Lace Trim = Lantern-Festival Cape.",
+     "Weave Leather Cord + Feather Trim = Flame-Feather Charm.",
+     "Place Lantern-Festival Cape + Flame-Feather Charm + First Lantern Wick on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "The first festival of the season. Tonight Threadneedle Lane gets its colours back.",
+   "expected_time_s": 300,
+   "reward_base_sparks": 30,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-012",
+    "outro": "STB-013"
+   }
+  },
+  {
+   "id": "CMS-02-01",
+   "n": 7,
+   "chapter": "CH-02",
+   "title": "The Lonely Musician",
+   "type": "standard",
+   "tier": "MEDIUM",
+   "customer": "CAST-05",
+   "brief": "Maestro Elowen hasn't played since his teacher passed. He wants to remember her: 'warm wood and singing strings'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "EMBER",
+      "MELODY"
+     ],
+     "aura_names": "Ember + Melody",
+     "clue": "“Warm wood and singing strings - ember and melody.”",
+     "solution_item": "ITM-069",
+     "solution_name": "Sonata Vest"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "MELODY"
+     ],
+     "aura_names": "Melody",
+     "clue": "“A sash that hums with her old tune - melody alone.”",
+     "solution_item": "ITM-070",
+     "solution_name": "Violin-String Sash"
+    },
+    "keepsake": {
+     "item": "ITM-033",
+     "name": "Teacher's Violin String",
+     "clue": "Pin her violin string in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-126",
+   "outfit_name": "Echoing Sonata",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-033"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Teacher's Violin String"
+   ],
+   "new_bases": [
+    "ITM-005",
+    "ITM-018"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-018",
+     "shape": "BLEND",
+     "a": "ITM-005",
+     "b": "ITM-002",
+     "result": "ITM-068",
+     "text": "Opera Satin + Lambswool = Resonance Satin"
+    },
+    {
+     "recipe": "RCP-019",
+     "shape": "TAILOR",
+     "a": "ITM-068",
+     "b": "ITM-015",
+     "result": "ITM-069",
+     "text": "Resonance Satin + Leather Cord = Sonata Vest"
+    },
+    {
+     "recipe": "RCP-020",
+     "shape": "SCARF",
+     "a": "ITM-005",
+     "b": "ITM-033",
+     "result": "ITM-070",
+     "text": "Opera Satin + Teacher's Violin String = Violin-String Sash"
+    }
+   ],
+   "discoveries": [
+    "ITM-068",
+    "ITM-069",
+    "ITM-070",
+    "ITM-126"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Ember + Melody. Accessory socket wants exactly Melody. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Opera Satin with a cloth that carries Ember.",
+     "Step 2: tailor Resonance Satin with a trim that carries Ember.",
+     "Step 3: fold Opera Satin with the keepsake (Melody).",
+     "Dress the mannequin: Sonata Vest in the garment socket, Violin-String Sash in the accessory socket, Teacher's Violin String in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Opera Satin + Lambswool = Resonance Satin.",
+     "Weave Resonance Satin + Leather Cord = Sonata Vest.",
+     "Weave Opera Satin + Teacher's Violin String = Violin-String Sash.",
+     "Place Sonata Vest + Violin-String Sash + Teacher's Violin String on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Melody answers to satin and to bows. The Music Room is open.",
+   "expected_time_s": 330,
+   "reward_base_sparks": 40,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-016",
+    "outro": "STB-017"
+   }
+  },
+  {
+   "id": "CMS-02-02",
+   "n": 8,
+   "chapter": "CH-02",
+   "title": "The Ballet Dancer's Tutu",
+   "type": "standard",
+   "tier": "MEDIUM",
+   "customer": "CAST-12",
+   "brief": "Colette forgot how to dance when her costume was swapped for a grey smock. She wants 'a garden that dances'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "BLOOM",
+      "MELODY"
+     ],
+     "aura_names": "Bloom + Melody",
+     "clue": "“A garden that dances - melody and bloom.”",
+     "solution_item": "ITM-072",
+     "solution_name": "Dancing-Garden Tutu"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "BLOOM",
+      "MELODY"
+     ],
+     "aura_names": "Bloom + Melody",
+     "clue": "“A bow of petals for the sash - melody and bloom.”",
+     "solution_item": "ITM-073",
+     "solution_name": "Petal-Bow Brooch"
+    },
+    "keepsake": {
+     "item": "ITM-034",
+     "name": "First-Recital Ribbon",
+     "clue": "Pin her first-recital ribbon in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-127",
+   "outfit_name": "Dancing Garden",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-034"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "First-Recital Ribbon"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-021",
+     "shape": "BLEND",
+     "a": "ITM-005",
+     "b": "ITM-003",
+     "result": "ITM-071",
+     "text": "Opera Satin + Mulberry Silk = Waltz Satin"
+    },
+    {
+     "recipe": "RCP-022",
+     "shape": "TAILOR",
+     "a": "ITM-071",
+     "b": "ITM-012",
+     "result": "ITM-072",
+     "text": "Waltz Satin + Lace Trim = Dancing-Garden Tutu"
+    },
+    {
+     "recipe": "RCP-023",
+     "shape": "ADORN",
+     "a": "ITM-018",
+     "b": "ITM-016",
+     "result": "ITM-073",
+     "text": "Bow Tie + Petal Button = Petal-Bow Brooch"
+    }
+   ],
+   "discoveries": [
+    "ITM-071",
+    "ITM-072",
+    "ITM-073",
+    "ITM-127"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Bloom + Melody. Accessory socket wants exactly Bloom + Melody. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Opera Satin with a cloth that carries Bloom.",
+     "Step 2: tailor Waltz Satin with a trim that carries Bloom.",
+     "Step 3: adorn Bow Tie with a trim that carries Bloom.",
+     "Dress the mannequin: Dancing-Garden Tutu in the garment socket, Petal-Bow Brooch in the accessory socket, First-Recital Ribbon in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Opera Satin + Mulberry Silk = Waltz Satin.",
+     "Weave Waltz Satin + Lace Trim = Dancing-Garden Tutu.",
+     "Weave Bow Tie + Petal Button = Petal-Bow Brooch.",
+     "Place Dancing-Garden Tutu + Petal-Bow Brooch + First-Recital Ribbon on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Satin carries melody; silk carries bloom; blend them for a cloth that does both.",
+   "expected_time_s": 330,
+   "reward_base_sparks": 40,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-018",
+    "outro": "STB-019"
+   }
+  },
+  {
+   "id": "CMS-02-03",
+   "n": 9,
+   "chapter": "CH-02",
+   "title": "The Opera Singer's Stage Gown",
+   "type": "standard",
+   "tier": "MEDIUM",
+   "customer": "CAST-13",
+   "brief": "Signora Vespera will reopen the Velvet Opera. She wants a gown for 'a voice that fills a gilded hall'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "MELODY",
+      "CROWN"
+     ],
+     "aura_names": "Melody + Crown",
+     "clue": "“A voice in a gilded hall - melody and crown.”",
+     "solution_item": "ITM-075",
+     "solution_name": "Gilded Stage Gown"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "MELODY",
+      "CROWN"
+     ],
+     "aura_names": "Melody + Crown",
+     "clue": "“A gilded bow at the neckline - melody and crown.”",
+     "solution_item": "ITM-076",
+     "solution_name": "Gilded Bow Brooch"
+    },
+    "keepsake": {
+     "item": "ITM-035",
+     "name": "Opening-Night Playbill",
+     "clue": "Pin her opening-night playbill in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-128",
+   "outfit_name": "Gilded Aria",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-035"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Opening-Night Playbill"
+   ],
+   "new_bases": [
+    "ITM-006",
+    "ITM-019"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-024",
+     "shape": "BLEND",
+     "a": "ITM-006",
+     "b": "ITM-005",
+     "result": "ITM-074",
+     "text": "Midnight Velvet + Opera Satin = Court Opera Velvet"
+    },
+    {
+     "recipe": "RCP-025",
+     "shape": "TAILOR",
+     "a": "ITM-074",
+     "b": "ITM-019",
+     "result": "ITM-075",
+     "text": "Court Opera Velvet + Gold Thread = Gilded Stage Gown"
+    },
+    {
+     "recipe": "RCP-026",
+     "shape": "ADORN",
+     "a": "ITM-018",
+     "b": "ITM-019",
+     "result": "ITM-076",
+     "text": "Bow Tie + Gold Thread = Gilded Bow Brooch"
+    }
+   ],
+   "discoveries": [
+    "ITM-074",
+    "ITM-075",
+    "ITM-076",
+    "ITM-128"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Melody + Crown. Accessory socket wants exactly Melody + Crown. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Midnight Velvet with a cloth that carries Melody.",
+     "Step 2: tailor Court Opera Velvet with a trim that carries Crown.",
+     "Step 3: adorn Bow Tie with a trim that carries Crown.",
+     "Dress the mannequin: Gilded Stage Gown in the garment socket, Gilded Bow Brooch in the accessory socket, Opening-Night Playbill in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Midnight Velvet + Opera Satin = Court Opera Velvet.",
+     "Weave Court Opera Velvet + Gold Thread = Gilded Stage Gown.",
+     "Weave Bow Tie + Gold Thread = Gilded Bow Brooch.",
+     "Place Gilded Stage Gown + Gilded Bow Brooch + Opening-Night Playbill on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Crown answers to midnight velvet and gold thread. The Velvet Salon is open.",
+   "expected_time_s": 330,
+   "reward_base_sparks": 40,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-020",
+    "outro": "STB-021"
+   }
+  },
+  {
+   "id": "CMS-02-04",
+   "n": 10,
+   "chapter": "CH-02",
+   "title": "The Mayor's Ceremonial Coat",
+   "type": "standard",
+   "tier": "MEDIUM",
+   "customer": "CAST-14",
+   "brief": "Mayor Quill will reopen the boutiques. He wants a coat of 'warmth for every citizen, dignity for the office'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "EMBER",
+      "CROWN"
+     ],
+     "aura_names": "Ember + Crown",
+     "clue": "“Warmth and dignity - ember and crown.”",
+     "solution_item": "ITM-078",
+     "solution_name": "Mayor's Ceremonial Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "CROWN"
+     ],
+     "aura_names": "Crown",
+     "clue": "“A chain of office - crown alone.”",
+     "solution_item": "ITM-079",
+     "solution_name": "Crest Chain"
+    },
+    "keepsake": {
+     "item": "ITM-036",
+     "name": "Civic Seal of Veloria",
+     "clue": "Pin the civic seal of Veloria in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-129",
+   "outfit_name": "Velvet Civic",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-036"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Civic Seal of Veloria"
+   ],
+   "new_bases": [
+    "ITM-020",
+    "ITM-021"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-027",
+     "shape": "BLEND",
+     "a": "ITM-006",
+     "b": "ITM-002",
+     "result": "ITM-077",
+     "text": "Midnight Velvet + Lambswool = Velvet Hearth"
+    },
+    {
+     "recipe": "RCP-028",
+     "shape": "TAILOR",
+     "a": "ITM-077",
+     "b": "ITM-019",
+     "result": "ITM-078",
+     "text": "Velvet Hearth + Gold Thread = Mayor's Ceremonial Coat"
+    },
+    {
+     "recipe": "RCP-029",
+     "shape": "ADORN",
+     "a": "ITM-019",
+     "b": "ITM-021",
+     "result": "ITM-079",
+     "text": "Gold Thread + Crest Button = Crest Chain"
+    }
+   ],
+   "discoveries": [
+    "ITM-077",
+    "ITM-078",
+    "ITM-079",
+    "ITM-129"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Ember + Crown. Accessory socket wants exactly Crown. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Midnight Velvet with a cloth that carries Ember.",
+     "Step 2: tailor Velvet Hearth with a trim that carries Crown.",
+     "Step 3: adorn Gold Thread with a trim that carries Crown.",
+     "Dress the mannequin: Mayor's Ceremonial Coat in the garment socket, Crest Chain in the accessory socket, Civic Seal of Veloria in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Midnight Velvet + Lambswool = Velvet Hearth.",
+     "Weave Velvet Hearth + Gold Thread = Mayor's Ceremonial Coat.",
+     "Weave Gold Thread + Crest Button = Crest Chain.",
+     "Place Mayor's Ceremonial Coat + Crest Chain + Civic Seal of Veloria on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "A chain of office is just two crown trims joined on the bench.",
+   "expected_time_s": 330,
+   "reward_base_sparks": 40,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-022",
+    "outro": "STB-023"
+   }
+  },
+  {
+   "id": "CMS-02-05",
+   "n": 11,
+   "chapter": "CH-02",
+   "title": "The Palace Archivist's Heritage Coat",
+   "type": "standard",
+   "tier": "MEDIUM",
+   "customer": "CAST-15",
+   "brief": "Archivist Lind keeps Veloria's wardrobe records. She wants a coat of 'the open sky over the palace, and its long memory'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "SKY",
+      "CROWN"
+     ],
+     "aura_names": "Sky + Crown",
+     "clue": "“Open sky over the palace - sky and crown.”",
+     "solution_item": "ITM-081",
+     "solution_name": "Archivist's Heritage Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "SKY",
+      "CROWN"
+     ],
+     "aura_names": "Sky + Crown",
+     "clue": "“A royal feather pin - sky and crown.”",
+     "solution_item": "ITM-082",
+     "solution_name": "Palace-Feather Pin"
+    },
+    "keepsake": {
+     "item": "ITM-037",
+     "name": "Palace Archive Key",
+     "clue": "Pin the palace archive key in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-130",
+   "outfit_name": "Keeper of Threads",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-037"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Palace Archive Key"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-030",
+     "shape": "BLEND",
+     "a": "ITM-006",
+     "b": "ITM-001",
+     "result": "ITM-080",
+     "text": "Midnight Velvet + Homespun Linen = Palace-Sky Velvet"
+    },
+    {
+     "recipe": "RCP-031",
+     "shape": "TAILOR",
+     "a": "ITM-080",
+     "b": "ITM-021",
+     "result": "ITM-081",
+     "text": "Palace-Sky Velvet + Crest Button = Archivist's Heritage Coat"
+    },
+    {
+     "recipe": "RCP-032",
+     "shape": "ADORN",
+     "a": "ITM-021",
+     "b": "ITM-014",
+     "result": "ITM-082",
+     "text": "Crest Button + Feather Trim = Palace-Feather Pin"
+    }
+   ],
+   "discoveries": [
+    "ITM-080",
+    "ITM-081",
+    "ITM-082",
+    "ITM-130"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Sky + Crown. Accessory socket wants exactly Sky + Crown. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Midnight Velvet with a cloth that carries Sky.",
+     "Step 2: tailor Palace-Sky Velvet with a trim that carries Crown.",
+     "Step 3: adorn Crest Button with a trim that carries Sky.",
+     "Dress the mannequin: Archivist's Heritage Coat in the garment socket, Palace-Feather Pin in the accessory socket, Palace Archive Key in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Midnight Velvet + Homespun Linen = Palace-Sky Velvet.",
+     "Weave Palace-Sky Velvet + Crest Button = Archivist's Heritage Coat.",
+     "Weave Crest Button + Feather Trim = Palace-Feather Pin.",
+     "Place Archivist's Heritage Coat + Palace-Feather Pin + Palace Archive Key on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Feather trims carry the sky; crest buttons carry the crown.",
+   "expected_time_s": 330,
+   "reward_base_sparks": 40,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-024",
+    "outro": "STB-025"
+   }
+  },
+  {
+   "id": "CMS-02-06",
+   "n": 12,
+   "chapter": "CH-02",
+   "title": "The Children's Choir Parade Cape",
+   "type": "story",
+   "tier": "MEDIUM",
+   "customer": "CAST-16",
+   "brief": "Miss Alder's Lantern School Choir leads the Boutique Row parade. They need a cape that 'flies like a kite and sings like a bell'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "SKY",
+      "MELODY"
+     ],
+     "aura_names": "Sky + Melody",
+     "clue": "“A kite that sings over the parade - sky and melody.”",
+     "solution_item": "ITM-084",
+     "solution_name": "Choir-Banner Cape"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "SKY",
+      "MELODY"
+     ],
+     "aura_names": "Sky + Melody",
+     "clue": "“A little bell on a swallow's feather - sky and melody.”",
+     "solution_item": "ITM-085",
+     "solution_name": "Swallow-Bell Pin"
+    },
+    "keepsake": {
+     "item": "ITM-038",
+     "name": "First Choir Bell",
+     "clue": "Pin the choir's first bell in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-131",
+   "outfit_name": "Parade of Song",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-038"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "First Choir Bell"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-033",
+     "shape": "BLEND",
+     "a": "ITM-005",
+     "b": "ITM-001",
+     "result": "ITM-083",
+     "text": "Opera Satin + Homespun Linen = Kite-Song Satin"
+    },
+    {
+     "recipe": "RCP-034",
+     "shape": "TAILOR",
+     "a": "ITM-083",
+     "b": "ITM-018",
+     "result": "ITM-084",
+     "text": "Kite-Song Satin + Bow Tie = Choir-Banner Cape"
+    },
+    {
+     "recipe": "RCP-035",
+     "shape": "ADORN",
+     "a": "ITM-020",
+     "b": "ITM-014",
+     "result": "ITM-085",
+     "text": "Bell Button + Feather Trim = Swallow-Bell Pin"
+    }
+   ],
+   "discoveries": [
+    "ITM-083",
+    "ITM-084",
+    "ITM-085",
+    "ITM-131"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Sky + Melody. Accessory socket wants exactly Sky + Melody. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Opera Satin with a cloth that carries Sky.",
+     "Step 2: tailor Kite-Song Satin with a trim that carries Melody.",
+     "Step 3: adorn Bell Button with a trim that carries Sky.",
+     "Dress the mannequin: Choir-Banner Cape in the garment socket, Swallow-Bell Pin in the accessory socket, First Choir Bell in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Opera Satin + Homespun Linen = Kite-Song Satin.",
+     "Weave Kite-Song Satin + Bow Tie = Choir-Banner Cape.",
+     "Weave Bell Button + Feather Trim = Swallow-Bell Pin.",
+     "Place Choir-Banner Cape + Swallow-Bell Pin + First Choir Bell on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "The parade passes Boutique Row tonight. Watch the grey vans at the end of the street.",
+   "expected_time_s": 390,
+   "reward_base_sparks": 40,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-026",
+    "outro": "STB-027"
+   }
+  },
+  {
+   "id": "CMS-03-01",
+   "n": 13,
+   "chapter": "CH-03",
+   "title": "The Little Inventor's Flight Suit",
+   "type": "standard",
+   "tier": "HARD",
+   "customer": "CAST-04",
+   "brief": "Pip has drawn a flying machine on the back of a paper bag. He needs a suit that can 'really, truly fly - sky and gears!'",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "SKY",
+      "SPARK"
+     ],
+     "aura_names": "Sky + Spark",
+     "clue": "“A flying machine that really flies - sky and spark.”",
+     "solution_item": "ITM-087",
+     "solution_name": "Little Inventor's Flight Suit"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "SPARK"
+     ],
+     "aura_names": "Spark",
+     "clue": "“Goggles that show how things work - spark alone.”",
+     "solution_item": "ITM-088",
+     "solution_name": "Propeller Brooch"
+    },
+    "keepsake": {
+     "item": "ITM-039",
+     "name": "Toy Wind-Up Propeller",
+     "clue": "Pin his toy wind-up propeller in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-132",
+   "outfit_name": "Little Inventor's Wings",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-039"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Toy Wind-Up Propeller"
+   ],
+   "new_bases": [
+    "ITM-007",
+    "ITM-008",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-036",
+     "shape": "BLEND",
+     "a": "ITM-007",
+     "b": "ITM-001",
+     "result": "ITM-086",
+     "text": "Tinker's Twill + Homespun Linen = Aero Twill"
+    },
+    {
+     "recipe": "RCP-037",
+     "shape": "TAILOR",
+     "a": "ITM-086",
+     "b": "ITM-022",
+     "result": "ITM-087",
+     "text": "Aero Twill + Copper Wire = Little Inventor's Flight Suit"
+    },
+    {
+     "recipe": "RCP-038",
+     "shape": "ADORN",
+     "a": "ITM-023",
+     "b": "ITM-022",
+     "result": "ITM-088",
+     "text": "Gear Button + Copper Wire = Propeller Brooch"
+    }
+   ],
+   "discoveries": [
+    "ITM-086",
+    "ITM-087",
+    "ITM-088",
+    "ITM-132"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Sky + Spark. Accessory socket wants exactly Spark. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Tinker's Twill with a cloth that carries Sky.",
+     "Step 2: tailor Aero Twill with a trim that carries Spark.",
+     "Step 3: adorn Gear Button with a trim that carries Spark.",
+     "Dress the mannequin: Little Inventor's Flight Suit in the garment socket, Propeller Brooch in the accessory socket, Toy Wind-Up Propeller in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Tinker's Twill + Homespun Linen = Aero Twill.",
+     "Weave Aero Twill + Copper Wire = Little Inventor's Flight Suit.",
+     "Weave Gear Button + Copper Wire = Propeller Brooch.",
+     "Place Little Inventor's Flight Suit + Propeller Brooch + Toy Wind-Up Propeller on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Spark answers to tinker's twill, copper wire and gear buttons. The Button Archive is open.",
+   "expected_time_s": 420,
+   "reward_base_sparks": 50,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-030",
+    "outro": "STB-031"
+   }
+  },
+  {
+   "id": "CMS-03-02",
+   "n": 14,
+   "chapter": "CH-03",
+   "title": "The Loom Operator's Rekindled Apron",
+   "type": "standard",
+   "tier": "HARD",
+   "customer": "CAST-17",
+   "brief": "Tomas runs an Evenhem loom and wears grey every day. He wants 'my father's workshop in autumn - warm, even when the mill is grey'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "EMBER"
+     ],
+     "aura_names": "Ember",
+     "clue": "“Warm as my father's workshop - ember alone. Grey cloth can be rekindled by a colour.”",
+     "solution_item": "ITM-089",
+     "solution_name": "Rekindled Work Apron"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "EMBER",
+      "BLOOM"
+     ],
+     "aura_names": "Ember + Bloom",
+     "clue": "“And a bit of my mum's window-box - ember and bloom.”",
+     "solution_item": "ITM-090",
+     "solution_name": "Window-Box Charm"
+    },
+    "keepsake": {
+     "item": "ITM-040",
+     "name": "Father's Workshop Brass Tag",
+     "clue": "Pin his father's workshop brass tag in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-133",
+   "outfit_name": "Workshop Rekindled",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-040"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Father's Workshop Brass Tag"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-039",
+     "shape": "TAILOR",
+     "a": "ITM-008",
+     "b": "ITM-011",
+     "result": "ITM-089",
+     "text": "Standard-Issue Flannel + Brass Button = Rekindled Work Apron"
+    },
+    {
+     "recipe": "RCP-040",
+     "shape": "ADORN",
+     "a": "ITM-015",
+     "b": "ITM-016",
+     "result": "ITM-090",
+     "text": "Leather Cord + Petal Button = Window-Box Charm"
+    }
+   ],
+   "discoveries": [
+    "ITM-089",
+    "ITM-090",
+    "ITM-133"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Ember. Accessory socket wants exactly Ember + Bloom. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: tailor Standard-Issue Flannel with a trim that carries Ember.",
+     "Step 2: adorn Leather Cord with a trim that carries Bloom.",
+     "Dress the mannequin: Rekindled Work Apron in the garment socket, Window-Box Charm in the accessory socket, Father's Workshop Brass Tag in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Standard-Issue Flannel + Brass Button = Rekindled Work Apron.",
+     "Weave Leather Cord + Petal Button = Window-Box Charm.",
+     "Place Rekindled Work Apron + Window-Box Charm + Father's Workshop Brass Tag on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Grey cloth has no aura. Pair it with ONE aura and the result takes that aura - grey becomes a canvas.",
+   "expected_time_s": 420,
+   "reward_base_sparks": 50,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-032",
+    "outro": "STB-033"
+   }
+  },
+  {
+   "id": "CMS-03-03",
+   "n": 15,
+   "chapter": "CH-03",
+   "title": "The Lamplighter's Glow Coat",
+   "type": "standard",
+   "tier": "HARD",
+   "customer": "CAST-18",
+   "brief": "Brin lights the plaza lamps at dusk. He wants a coat that glows without fire: 'a warm glow that never burns out'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "EMBER",
+      "SPARK"
+     ],
+     "aura_names": "Ember + Spark",
+     "clue": "“A warm glow that never burns out - ember and spark.”",
+     "solution_item": "ITM-092",
+     "solution_name": "Lamplighter's Glow Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "EMBER",
+      "SPARK"
+     ],
+     "aura_names": "Ember + Spark",
+     "clue": "“A little ember at the collar - ember and spark.”",
+     "solution_item": "ITM-093",
+     "solution_name": "Ember-Spark Clasp"
+    },
+    "keepsake": {
+     "item": "ITM-041",
+     "name": "Glass Lamp Chimney",
+     "clue": "Pin the glass lamp chimney in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-134",
+   "outfit_name": "Lamplighter's Glow",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-041"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Glass Lamp Chimney"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-041",
+     "shape": "BLEND",
+     "a": "ITM-007",
+     "b": "ITM-002",
+     "result": "ITM-091",
+     "text": "Tinker's Twill + Lambswool = Copper-Hearth Twill"
+    },
+    {
+     "recipe": "RCP-042",
+     "shape": "TAILOR",
+     "a": "ITM-091",
+     "b": "ITM-022",
+     "result": "ITM-092",
+     "text": "Copper-Hearth Twill + Copper Wire = Lamplighter's Glow Coat"
+    },
+    {
+     "recipe": "RCP-043",
+     "shape": "ADORN",
+     "a": "ITM-011",
+     "b": "ITM-022",
+     "result": "ITM-093",
+     "text": "Brass Button + Copper Wire = Ember-Spark Clasp"
+    }
+   ],
+   "discoveries": [
+    "ITM-091",
+    "ITM-092",
+    "ITM-093",
+    "ITM-134"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Ember + Spark. Accessory socket wants exactly Ember + Spark. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Tinker's Twill with a cloth that carries Ember.",
+     "Step 2: tailor Copper-Hearth Twill with a trim that carries Spark.",
+     "Step 3: adorn Brass Button with a trim that carries Spark.",
+     "Dress the mannequin: Lamplighter's Glow Coat in the garment socket, Ember-Spark Clasp in the accessory socket, Glass Lamp Chimney in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Tinker's Twill + Lambswool = Copper-Hearth Twill.",
+     "Weave Copper-Hearth Twill + Copper Wire = Lamplighter's Glow Coat.",
+     "Weave Brass Button + Copper Wire = Ember-Spark Clasp.",
+     "Place Lamplighter's Glow Coat + Ember-Spark Clasp + Glass Lamp Chimney on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Only a grey pair stays silent. One colour plus grey becomes that colour.",
+   "expected_time_s": 420,
+   "reward_base_sparks": 50,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-034",
+    "outro": "STB-035"
+   }
+  },
+  {
+   "id": "CMS-03-04",
+   "n": 16,
+   "chapter": "CH-03",
+   "title": "The Evenhem Clerk's Sunday Coat",
+   "type": "standard",
+   "tier": "HARD",
+   "customer": "CAST-19",
+   "brief": "Miss Henley files grey invoices all week. On Sundays she rides the ferry. She wants a coat to remember who she is under the uniform.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "TIDE"
+     ],
+     "aura_names": "Tide",
+     "clue": "“The harbour on my Sundays - tide alone. Let grey be my canvas.”",
+     "solution_item": "ITM-094",
+     "solution_name": "Sunday Harbour Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "TIDE",
+      "SPARK"
+     ],
+     "aura_names": "Tide + Spark",
+     "clue": "“The Sunday ferry's brass timetable charm - tide and spark.”",
+     "solution_item": "ITM-095",
+     "solution_name": "Sunday Ferry Charm"
+    },
+    "keepsake": {
+     "item": "ITM-042",
+     "name": "Sunday Ferry Ticket",
+     "clue": "Pin her Sunday ferry ticket in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-135",
+   "outfit_name": "Sunday-Out Coat",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-042"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Sunday Ferry Ticket"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-044",
+     "shape": "TAILOR",
+     "a": "ITM-008",
+     "b": "ITM-013",
+     "result": "ITM-094",
+     "text": "Standard-Issue Flannel + Sail Thread = Sunday Harbour Coat"
+    },
+    {
+     "recipe": "RCP-045",
+     "shape": "ADORN",
+     "a": "ITM-017",
+     "b": "ITM-023",
+     "result": "ITM-095",
+     "text": "Pearl Button + Gear Button = Sunday Ferry Charm"
+    }
+   ],
+   "discoveries": [
+    "ITM-094",
+    "ITM-095",
+    "ITM-135"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Tide. Accessory socket wants exactly Tide + Spark. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: tailor Standard-Issue Flannel with a trim that carries Tide.",
+     "Step 2: adorn Pearl Button with a trim that carries Spark.",
+     "Dress the mannequin: Sunday Harbour Coat in the garment socket, Sunday Ferry Charm in the accessory socket, Sunday Ferry Ticket in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Standard-Issue Flannel + Sail Thread = Sunday Harbour Coat.",
+     "Weave Pearl Button + Gear Button = Sunday Ferry Charm.",
+     "Place Sunday Harbour Coat + Sunday Ferry Charm + Sunday Ferry Ticket on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "A grey cloth plus a tide trim makes a tide garment. Grey adds nothing; the colour leads.",
+   "expected_time_s": 420,
+   "reward_base_sparks": 50,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-036",
+    "outro": "STB-037"
+   }
+  },
+  {
+   "id": "CMS-03-05",
+   "n": 17,
+   "chapter": "CH-03",
+   "title": "The Harbour Chorister's Song Dress",
+   "type": "standard",
+   "tier": "HARD",
+   "customer": "CAST-20",
+   "brief": "Nerissa sings with the harbour choir. She wants a dress of 'waves that hum a lullaby' for the evening service.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "TIDE",
+      "MELODY"
+     ],
+     "aura_names": "Tide + Melody",
+     "clue": "“Waves that hum a lullaby - tide and melody.”",
+     "solution_item": "ITM-097",
+     "solution_name": "Harbour Chorister's Dress"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "TIDE",
+      "MELODY"
+     ],
+     "aura_names": "Tide + Melody",
+     "clue": "“A bow of sea-pearls that rings - tide and melody.”",
+     "solution_item": "ITM-098",
+     "solution_name": "Wave-Bow Brooch"
+    },
+    "keepsake": {
+     "item": "ITM-043",
+     "name": "Tuning Bell from the Harbour Choir",
+     "clue": "Pin the choir's tuning bell in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-136",
+   "outfit_name": "Chorister's Tide-Song",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-043"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Tuning Bell from the Harbour Choir"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-046",
+     "shape": "BLEND",
+     "a": "ITM-005",
+     "b": "ITM-004",
+     "result": "ITM-096",
+     "text": "Opera Satin + Sailcloth = Sea-Song Satin"
+    },
+    {
+     "recipe": "RCP-047",
+     "shape": "TAILOR",
+     "a": "ITM-096",
+     "b": "ITM-018",
+     "result": "ITM-097",
+     "text": "Sea-Song Satin + Bow Tie = Harbour Chorister's Dress"
+    },
+    {
+     "recipe": "RCP-048",
+     "shape": "ADORN",
+     "a": "ITM-018",
+     "b": "ITM-017",
+     "result": "ITM-098",
+     "text": "Bow Tie + Pearl Button = Wave-Bow Brooch"
+    }
+   ],
+   "discoveries": [
+    "ITM-096",
+    "ITM-097",
+    "ITM-098",
+    "ITM-136"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Tide + Melody. Accessory socket wants exactly Tide + Melody. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Opera Satin with a cloth that carries Tide.",
+     "Step 2: tailor Sea-Song Satin with a trim that carries Melody.",
+     "Step 3: adorn Bow Tie with a trim that carries Tide.",
+     "Dress the mannequin: Harbour Chorister's Dress in the garment socket, Wave-Bow Brooch in the accessory socket, Tuning Bell from the Harbour Choir in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Opera Satin + Sailcloth = Sea-Song Satin.",
+     "Weave Sea-Song Satin + Bow Tie = Harbour Chorister's Dress.",
+     "Weave Bow Tie + Pearl Button = Wave-Bow Brooch.",
+     "Place Harbour Chorister's Dress + Wave-Bow Brooch + Tuning Bell from the Harbour Choir on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Blend satin (melody) with sailcloth (tide), then finish it with a melody trim.",
+   "expected_time_s": 420,
+   "reward_base_sparks": 50,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-038",
+    "outro": "STB-039"
+   }
+  },
+  {
+   "id": "CMS-03-06",
+   "n": 18,
+   "chapter": "CH-03",
+   "title": "The Master Tailor's Reformer's Coat",
+   "type": "story",
+   "tier": "HARD",
+   "customer": "CAST-07",
+   "brief": "Bennet Voss, Master Tailor of Evenhem, sends a challenge: make him a coat for the Gala that proves 'the past and the future can be sewn together'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "CROWN",
+      "SPARK"
+     ],
+     "aura_names": "Crown + Spark",
+     "clue": "“Heritage and invention - crown and spark.”",
+     "solution_item": "ITM-100",
+     "solution_name": "Reformer's Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "CROWN",
+      "SPARK"
+     ],
+     "aura_names": "Crown + Spark",
+     "clue": "“A clasp that snaps and sparks - crown and spark.”",
+     "solution_item": "ITM-101",
+     "solution_name": "Crown-Spark Clasp"
+    },
+    "keepsake": {
+     "item": "ITM-044",
+     "name": "Founder's Crown Button",
+     "clue": "Pin the founder's crown button in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-137",
+   "outfit_name": "Gala Reformer",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-044"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Founder's Crown Button"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-049",
+     "shape": "BLEND",
+     "a": "ITM-006",
+     "b": "ITM-007",
+     "result": "ITM-099",
+     "text": "Midnight Velvet + Tinker's Twill = Court-Tinker Velvet"
+    },
+    {
+     "recipe": "RCP-050",
+     "shape": "TAILOR",
+     "a": "ITM-099",
+     "b": "ITM-019",
+     "result": "ITM-100",
+     "text": "Court-Tinker Velvet + Gold Thread = Reformer's Coat"
+    },
+    {
+     "recipe": "RCP-051",
+     "shape": "ADORN",
+     "a": "ITM-021",
+     "b": "ITM-022",
+     "result": "ITM-101",
+     "text": "Crest Button + Copper Wire = Crown-Spark Clasp"
+    }
+   ],
+   "discoveries": [
+    "ITM-099",
+    "ITM-100",
+    "ITM-101",
+    "ITM-137"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Crown + Spark. Accessory socket wants exactly Crown + Spark. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Midnight Velvet with a cloth that carries Spark.",
+     "Step 2: tailor Court-Tinker Velvet with a trim that carries Crown.",
+     "Step 3: adorn Crest Button with a trim that carries Spark.",
+     "Dress the mannequin: Reformer's Coat in the garment socket, Crown-Spark Clasp in the accessory socket, Founder's Crown Button in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Midnight Velvet + Tinker's Twill = Court-Tinker Velvet.",
+     "Weave Court-Tinker Velvet + Gold Thread = Reformer's Coat.",
+     "Weave Crest Button + Copper Wire = Crown-Spark Clasp.",
+     "Place Reformer's Coat + Crown-Spark Clasp + Founder's Crown Button on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Tonight is the Evenhem Gala. Bring every stitch you know.",
+   "expected_time_s": 480,
+   "reward_base_sparks": 50,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-040",
+    "outro": "STB-041"
+   }
+  },
+  {
+   "id": "CMS-04-01",
+   "n": 19,
+   "chapter": "CH-04",
+   "title": "The Schoolteacher's First-Day Dress",
+   "type": "standard",
+   "tier": "EXPERT",
+   "customer": "CAST-21",
+   "brief": "Miss Petrarch remembers the first day of school: kites over the flower beds. She wants to carry it into her new classroom.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "SKY",
+      "BLOOM"
+     ],
+     "aura_names": "Sky + Bloom",
+     "clue": "“Kites over the flower beds - sky and bloom.”",
+     "solution_item": "ITM-103",
+     "solution_name": "Schoolteacher's Meadow Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "BLOOM",
+      "TIDE"
+     ],
+     "aura_names": "Bloom + Tide",
+     "clue": "“A petal pin with a drop of dew - bloom and tide.”",
+     "solution_item": "ITM-104",
+     "solution_name": "Dew-Petal Pin"
+    },
+    "keepsake": {
+     "item": "ITM-045",
+     "name": "Pressed Playground Daisy",
+     "clue": "Pin her pressed playground daisy in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-138",
+   "outfit_name": "First-Day Meadow",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-009",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-025",
+    "ITM-026",
+    "ITM-045"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Firefly Tulle",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Heirloom Lace",
+    "Star Sequins",
+    "Pressed Playground Daisy"
+   ],
+   "new_bases": [
+    "ITM-009",
+    "ITM-025",
+    "ITM-026"
+   ],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-052",
+     "shape": "BLEND",
+     "a": "ITM-001",
+     "b": "ITM-003",
+     "result": "ITM-102",
+     "text": "Homespun Linen + Mulberry Silk = Meadow-Sky Silk"
+    },
+    {
+     "recipe": "RCP-053",
+     "shape": "TAILOR",
+     "a": "ITM-102",
+     "b": "ITM-012",
+     "result": "ITM-103",
+     "text": "Meadow-Sky Silk + Lace Trim = Schoolteacher's Meadow Coat"
+    },
+    {
+     "recipe": "RCP-054",
+     "shape": "ADORN",
+     "a": "ITM-016",
+     "b": "ITM-013",
+     "result": "ITM-104",
+     "text": "Petal Button + Sail Thread = Dew-Petal Pin"
+    }
+   ],
+   "discoveries": [
+    "ITM-102",
+    "ITM-103",
+    "ITM-104",
+    "ITM-138"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Sky + Bloom. Accessory socket wants exactly Bloom + Tide. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Homespun Linen with a cloth that carries Bloom.",
+     "Step 2: tailor Meadow-Sky Silk with a trim that carries Bloom.",
+     "Step 3: adorn Petal Button with a trim that carries Tide.",
+     "Dress the mannequin: Schoolteacher's Meadow Coat in the garment socket, Dew-Petal Pin in the accessory socket, Pressed Playground Daisy in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Homespun Linen + Mulberry Silk = Meadow-Sky Silk.",
+     "Weave Meadow-Sky Silk + Lace Trim = Schoolteacher's Meadow Coat.",
+     "Weave Petal Button + Sail Thread = Dew-Petal Pin.",
+     "Place Schoolteacher's Meadow Coat + Dew-Petal Pin + Pressed Playground Daisy on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "The attic is open. Every material you know is on the shelves.",
+   "expected_time_s": 510,
+   "reward_base_sparks": 60,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-044",
+    "outro": "STB-045"
+   }
+  },
+  {
+   "id": "CMS-04-02",
+   "n": 20,
+   "chapter": "CH-04",
+   "title": "The Admiral's Greatcoat",
+   "type": "standard",
+   "tier": "EXPERT",
+   "customer": "CAST-22",
+   "brief": "Admiral Brine served Veloria's harbour fleet. He wants a coat of 'the fleet and the crown - our seafaring heritage'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "TIDE",
+      "CROWN"
+     ],
+     "aura_names": "Tide + Crown",
+     "clue": "“The fleet and the crown - tide and crown.”",
+     "solution_item": "ITM-106",
+     "solution_name": "Admiral's Greatcoat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "TIDE",
+      "CROWN"
+     ],
+     "aura_names": "Tide + Crown",
+     "clue": "“A sea-worn clasp of gold and pearl - tide and crown.”",
+     "solution_item": "ITM-107",
+     "solution_name": "Admiral's Clasp"
+    },
+    "keepsake": {
+     "item": "ITM-046",
+     "name": "Harbour Charter Seal",
+     "clue": "Pin the harbour charter seal in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-139",
+   "outfit_name": "Admiral of the Harbour",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-009",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-025",
+    "ITM-026",
+    "ITM-046"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Firefly Tulle",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Heirloom Lace",
+    "Star Sequins",
+    "Harbour Charter Seal"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-055",
+     "shape": "BLEND",
+     "a": "ITM-006",
+     "b": "ITM-004",
+     "result": "ITM-105",
+     "text": "Midnight Velvet + Sailcloth = Fleet Velvet"
+    },
+    {
+     "recipe": "RCP-056",
+     "shape": "TAILOR",
+     "a": "ITM-105",
+     "b": "ITM-025",
+     "result": "ITM-106",
+     "text": "Fleet Velvet + Heirloom Lace = Admiral's Greatcoat"
+    },
+    {
+     "recipe": "RCP-057",
+     "shape": "ADORN",
+     "a": "ITM-019",
+     "b": "ITM-017",
+     "result": "ITM-107",
+     "text": "Gold Thread + Pearl Button = Admiral's Clasp"
+    }
+   ],
+   "discoveries": [
+    "ITM-105",
+    "ITM-106",
+    "ITM-107",
+    "ITM-139"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Tide + Crown. Accessory socket wants exactly Tide + Crown. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Midnight Velvet with a cloth that carries Tide.",
+     "Step 2: tailor Fleet Velvet with a trim that carries Crown.",
+     "Step 3: adorn Gold Thread with a trim that carries Tide.",
+     "Dress the mannequin: Admiral's Greatcoat in the garment socket, Admiral's Clasp in the accessory socket, Harbour Charter Seal in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Midnight Velvet + Sailcloth = Fleet Velvet.",
+     "Weave Fleet Velvet + Heirloom Lace = Admiral's Greatcoat.",
+     "Weave Gold Thread + Pearl Button = Admiral's Clasp.",
+     "Place Admiral's Greatcoat + Admiral's Clasp + Harbour Charter Seal on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Heirloom lace is crown you can tailor - and crown you can pair with pearls.",
+   "expected_time_s": 510,
+   "reward_base_sparks": 60,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-046",
+    "outro": "STB-047"
+   }
+  },
+  {
+   "id": "CMS-04-03",
+   "n": 21,
+   "chapter": "CH-04",
+   "title": "The Lightkeeper's Storm Coat",
+   "type": "standard",
+   "tier": "EXPERT",
+   "customer": "CAST-23",
+   "brief": "Keeper Juna wants to light the North Light with lightning instead of oil. She needs a coat for 'storm waves lit by lightning'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "TIDE",
+      "SPARK"
+     ],
+     "aura_names": "Tide + Spark",
+     "clue": "“Storm waves lit by lightning - tide and spark.”",
+     "solution_item": "ITM-109",
+     "solution_name": "Lightkeeper's Storm Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "SKY",
+      "SPARK"
+     ],
+     "aura_names": "Sky + Spark",
+     "clue": "“A weather-vane pin of feather and gear - sky and spark.”",
+     "solution_item": "ITM-110",
+     "solution_name": "Storm-Vane Pin"
+    },
+    "keepsake": {
+     "item": "ITM-047",
+     "name": "Lightning Rod Tip",
+     "clue": "Pin the lightning rod tip in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-140",
+   "outfit_name": "Storm-Light Keeper",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-009",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-025",
+    "ITM-026",
+    "ITM-047"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Firefly Tulle",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Heirloom Lace",
+    "Star Sequins",
+    "Lightning Rod Tip"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-058",
+     "shape": "BLEND",
+     "a": "ITM-007",
+     "b": "ITM-004",
+     "result": "ITM-108",
+     "text": "Tinker's Twill + Sailcloth = Storm-Spark Twill"
+    },
+    {
+     "recipe": "RCP-059",
+     "shape": "TAILOR",
+     "a": "ITM-108",
+     "b": "ITM-026",
+     "result": "ITM-109",
+     "text": "Storm-Spark Twill + Star Sequins = Lightkeeper's Storm Coat"
+    },
+    {
+     "recipe": "RCP-060",
+     "shape": "ADORN",
+     "a": "ITM-014",
+     "b": "ITM-023",
+     "result": "ITM-110",
+     "text": "Feather Trim + Gear Button = Storm-Vane Pin"
+    }
+   ],
+   "discoveries": [
+    "ITM-108",
+    "ITM-109",
+    "ITM-110",
+    "ITM-140"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Tide + Spark. Accessory socket wants exactly Sky + Spark. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Tinker's Twill with a cloth that carries Tide.",
+     "Step 2: tailor Storm-Spark Twill with a trim that carries Spark.",
+     "Step 3: adorn Feather Trim with a trim that carries Spark.",
+     "Dress the mannequin: Lightkeeper's Storm Coat in the garment socket, Storm-Vane Pin in the accessory socket, Lightning Rod Tip in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Tinker's Twill + Sailcloth = Storm-Spark Twill.",
+     "Weave Storm-Spark Twill + Star Sequins = Lightkeeper's Storm Coat.",
+     "Weave Feather Trim + Gear Button = Storm-Vane Pin.",
+     "Place Lightkeeper's Storm Coat + Storm-Vane Pin + Lightning Rod Tip on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Star sequins are spark. Tailor them onto a tide-and-spark cloth.",
+   "expected_time_s": 510,
+   "reward_base_sparks": 60,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-048",
+    "outro": "STB-049"
+   }
+  },
+  {
+   "id": "CMS-04-04",
+   "n": 22,
+   "chapter": "CH-04",
+   "title": "The Music-Box Maker's Waltz Coat",
+   "type": "standard",
+   "tier": "EXPERT",
+   "customer": "CAST-24",
+   "brief": "Tock winds the city's music boxes by hand. He wants a coat for 'a song that winds itself and never stops'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "MELODY",
+      "SPARK"
+     ],
+     "aura_names": "Melody + Spark",
+     "clue": "“A song that winds itself - melody and spark.”",
+     "solution_item": "ITM-112",
+     "solution_name": "Music-Box Maker's Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "MELODY",
+      "SPARK"
+     ],
+     "aura_names": "Melody + Spark",
+     "clue": "“A bow with a ticking gear - melody and spark.”",
+     "solution_item": "ITM-113",
+     "solution_name": "Music-Box Bow Pin"
+    },
+    "keepsake": {
+     "item": "ITM-048",
+     "name": "Hand-Crank Tune Pin",
+     "clue": "Pin the hand-crank tune pin in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-141",
+   "outfit_name": "Music-Box Waltz",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-009",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-025",
+    "ITM-026",
+    "ITM-048"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Firefly Tulle",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Heirloom Lace",
+    "Star Sequins",
+    "Hand-Crank Tune Pin"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-061",
+     "shape": "BLEND",
+     "a": "ITM-005",
+     "b": "ITM-007",
+     "result": "ITM-111",
+     "text": "Opera Satin + Tinker's Twill = Clockwork Satin"
+    },
+    {
+     "recipe": "RCP-062",
+     "shape": "TAILOR",
+     "a": "ITM-111",
+     "b": "ITM-022",
+     "result": "ITM-112",
+     "text": "Clockwork Satin + Copper Wire = Music-Box Maker's Coat"
+    },
+    {
+     "recipe": "RCP-063",
+     "shape": "ADORN",
+     "a": "ITM-018",
+     "b": "ITM-023",
+     "result": "ITM-113",
+     "text": "Bow Tie + Gear Button = Music-Box Bow Pin"
+    }
+   ],
+   "discoveries": [
+    "ITM-111",
+    "ITM-112",
+    "ITM-113",
+    "ITM-141"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Melody + Spark. Accessory socket wants exactly Melody + Spark. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Opera Satin with a cloth that carries Spark.",
+     "Step 2: tailor Clockwork Satin with a trim that carries Spark.",
+     "Step 3: adorn Bow Tie with a trim that carries Spark.",
+     "Dress the mannequin: Music-Box Maker's Coat in the garment socket, Music-Box Bow Pin in the accessory socket, Hand-Crank Tune Pin in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Opera Satin + Tinker's Twill = Clockwork Satin.",
+     "Weave Clockwork Satin + Copper Wire = Music-Box Maker's Coat.",
+     "Weave Bow Tie + Gear Button = Music-Box Bow Pin.",
+     "Place Music-Box Maker's Coat + Music-Box Bow Pin + Hand-Crank Tune Pin on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Satin sings; twill thinks; copper wire finishes.",
+   "expected_time_s": 510,
+   "reward_base_sparks": 60,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-050",
+    "outro": "STB-051"
+   }
+  },
+  {
+   "id": "CMS-04-05",
+   "n": 23,
+   "chapter": "CH-04",
+   "title": "Voss's Firefly Coat",
+   "type": "story",
+   "tier": "EXPERT",
+   "customer": "CAST-07",
+   "brief": "Bennet Voss brings a button his mother sewed onto his first coat. He asks for 'the coat she would have made - fireflies over her garden'.",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "BLOOM",
+      "SPARK"
+     ],
+     "aura_names": "Bloom + Spark",
+     "clue": "“Fireflies over my mother's garden - bloom and spark.”",
+     "solution_item": "ITM-115",
+     "solution_name": "Firefly Garden Coat"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "BLOOM",
+      "SPARK"
+     ],
+     "aura_names": "Bloom + Spark",
+     "clue": "“Petals with a little firelight - bloom and spark.”",
+     "solution_item": "ITM-116",
+     "solution_name": "Firefly Petal Pin"
+    },
+    "keepsake": {
+     "item": "ITM-049",
+     "name": "Mother's Firefly Button",
+     "clue": "Pin his mother's firefly button in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-142",
+   "outfit_name": "Firefly Garden",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-009",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-025",
+    "ITM-026",
+    "ITM-049"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Firefly Tulle",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Heirloom Lace",
+    "Star Sequins",
+    "Mother's Firefly Button"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-064",
+     "shape": "BLEND",
+     "a": "ITM-009",
+     "b": "ITM-007",
+     "result": "ITM-114",
+     "text": "Firefly Tulle + Tinker's Twill = Firefly Silk"
+    },
+    {
+     "recipe": "RCP-065",
+     "shape": "TAILOR",
+     "a": "ITM-114",
+     "b": "ITM-026",
+     "result": "ITM-115",
+     "text": "Firefly Silk + Star Sequins = Firefly Garden Coat"
+    },
+    {
+     "recipe": "RCP-066",
+     "shape": "ADORN",
+     "a": "ITM-016",
+     "b": "ITM-026",
+     "result": "ITM-116",
+     "text": "Petal Button + Star Sequins = Firefly Petal Pin"
+    }
+   ],
+   "discoveries": [
+    "ITM-114",
+    "ITM-115",
+    "ITM-116",
+    "ITM-142"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Bloom + Spark. Accessory socket wants exactly Bloom + Spark. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Firefly Tulle with a cloth that carries Spark.",
+     "Step 2: tailor Firefly Silk with a trim that carries Spark.",
+     "Step 3: adorn Petal Button with a trim that carries Spark.",
+     "Dress the mannequin: Firefly Garden Coat in the garment socket, Firefly Petal Pin in the accessory socket, Mother's Firefly Button in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Firefly Tulle + Tinker's Twill = Firefly Silk.",
+     "Weave Firefly Silk + Star Sequins = Firefly Garden Coat.",
+     "Weave Petal Button + Star Sequins = Firefly Petal Pin.",
+     "Place Firefly Garden Coat + Firefly Petal Pin + Mother's Firefly Button on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "Firefly tulle carries bloom; star sequins carry spark.",
+   "expected_time_s": 570,
+   "reward_base_sparks": 60,
+   "full_sample": false,
+   "story": {
+    "intro": "STB-052",
+    "outro": "STB-053"
+   }
+  },
+  {
+   "id": "CMS-04-06",
+   "n": 24,
+   "chapter": "CH-04",
+   "title": "The Forgotten Queen's Childhood Dress",
+   "type": "story",
+   "tier": "EXPERT",
+   "customer": "CAST-06",
+   "brief": "Queen Isolde has worn grey for ten years. “I want the dress I wore when I was seven, in the palace garden. Nobody remembers what it looked like.”",
+   "blueprint": {
+    "garment": {
+     "kind": "GARMENT",
+     "aura": [
+      "BLOOM",
+      "CROWN"
+     ],
+     "aura_names": "Bloom + Crown",
+     "clue": "“A crown of flowers - bloom and crown.”",
+     "solution_item": "ITM-118",
+     "solution_name": "Little Isolde's Flower-Crown Dress"
+    },
+    "accessory": {
+     "kind": "ACCESSORY",
+     "aura": [
+      "BLOOM",
+      "CROWN"
+     ],
+     "aura_names": "Bloom + Crown",
+     "clue": "“The ribbon that held my flower crown - bloom and crown.”",
+     "solution_item": "ITM-119",
+     "solution_name": "Heirloom-Petal Ribbon"
+    },
+    "keepsake": {
+     "item": "ITM-050",
+     "name": "Childhood Flower Crown",
+     "clue": "Pin her childhood flower crown in the heart socket."
+    }
+   },
+   "outfit_item": "ITM-143",
+   "outfit_name": "The Flower-Crown Dress",
+   "crate": [
+    "ITM-001",
+    "ITM-002",
+    "ITM-003",
+    "ITM-004",
+    "ITM-005",
+    "ITM-006",
+    "ITM-007",
+    "ITM-008",
+    "ITM-009",
+    "ITM-010",
+    "ITM-011",
+    "ITM-012",
+    "ITM-013",
+    "ITM-014",
+    "ITM-015",
+    "ITM-016",
+    "ITM-017",
+    "ITM-018",
+    "ITM-019",
+    "ITM-020",
+    "ITM-021",
+    "ITM-022",
+    "ITM-023",
+    "ITM-024",
+    "ITM-025",
+    "ITM-026",
+    "ITM-050"
+   ],
+   "crate_names": [
+    "Homespun Linen",
+    "Lambswool",
+    "Mulberry Silk",
+    "Sailcloth",
+    "Opera Satin",
+    "Midnight Velvet",
+    "Tinker's Twill",
+    "Standard-Issue Flannel",
+    "Firefly Tulle",
+    "Ribbon",
+    "Brass Button",
+    "Lace Trim",
+    "Sail Thread",
+    "Feather Trim",
+    "Leather Cord",
+    "Petal Button",
+    "Pearl Button",
+    "Bow Tie",
+    "Gold Thread",
+    "Bell Button",
+    "Crest Button",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Grey Thread",
+    "Heirloom Lace",
+    "Star Sequins",
+    "Childhood Flower Crown"
+   ],
+   "new_bases": [],
+   "canonical_weaves": [
+    {
+     "recipe": "RCP-067",
+     "shape": "BLEND",
+     "a": "ITM-006",
+     "b": "ITM-009",
+     "result": "ITM-117",
+     "text": "Midnight Velvet + Firefly Tulle = Coronation Garden Velvet"
+    },
+    {
+     "recipe": "RCP-068",
+     "shape": "TAILOR",
+     "a": "ITM-117",
+     "b": "ITM-025",
+     "result": "ITM-118",
+     "text": "Coronation Garden Velvet + Heirloom Lace = Little Isolde's Flower-Crown Dress"
+    },
+    {
+     "recipe": "RCP-069",
+     "shape": "ADORN",
+     "a": "ITM-025",
+     "b": "ITM-016",
+     "result": "ITM-119",
+     "text": "Heirloom Lace + Petal Button = Heirloom-Petal Ribbon"
+    }
+   ],
+   "discoveries": [
+    "ITM-117",
+    "ITM-118",
+    "ITM-119",
+    "ITM-143"
+   ],
+   "hints": {
+    "aura": "Garment socket wants exactly Bloom + Crown. Accessory socket wants exactly Bloom + Crown. Only one garment and one accessory in Veloria carry exactly those colours.",
+    "nudge": [
+     "Step 1: blend Midnight Velvet with a cloth that carries Bloom.",
+     "Step 2: tailor Coronation Garden Velvet with a trim that carries Crown.",
+     "Step 3: adorn Heirloom Lace with a trim that carries Bloom.",
+     "Dress the mannequin: Little Isolde's Flower-Crown Dress in the garment socket, Heirloom-Petal Ribbon in the accessory socket, Childhood Flower Crown in the heart socket, then press Present Outfit."
+    ],
+    "answer": [
+     "Weave Midnight Velvet + Firefly Tulle = Coronation Garden Velvet.",
+     "Weave Coronation Garden Velvet + Heirloom Lace = Little Isolde's Flower-Crown Dress.",
+     "Weave Heirloom Lace + Petal Button = Heirloom-Petal Ribbon.",
+     "Place Little Isolde's Flower-Crown Dress + Heirloom-Petal Ribbon + Childhood Flower Crown on the mannequin and press Present Outfit."
+    ]
+   },
+   "margin_note": "This is the dress Odette made first. The whole Last Collection is waiting for it.",
+   "expected_time_s": 570,
+   "reward_base_sparks": 60,
+   "full_sample": true,
+   "story": {
+    "intro": "STB-054",
+    "outro": "STB-055"
+   }
+  }
+ ]
+}

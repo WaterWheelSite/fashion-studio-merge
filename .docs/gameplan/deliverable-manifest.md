@@ -1,0 +1,40 @@
+# Deliverable Manifest
+
+Preset: **Standard** (`ASM-001`). For each artifact: ID, file, purpose, module, status (`Written` / `N/A — reason` / `Blocked`), preset required?, owner, dependencies, acceptance criteria.
+
+| ID | File | Purpose | Module | Status | Preset required | Owner | Dependencies | Acceptance criteria |
+|---|---|---|---|---|---|---|---|---|
+| `DEL-001` | `GAME-DESIGN.md` | Complete master document rebuilt after the last batch | SKILL | Written | All | Producer | All files | Embedded sections, register snapshots, traceability summary, self-check |
+| `DEL-002` | `PROGRESS.md` | Gate/batch checklist, next action, open counts | SKILL | Written | All | Producer | All files | Current; gates and counts accurate |
+| `DEL-003` | `profile.md` | Game Profile, classification, needs, hypothesis, risks, smallest prototype | SKILL | Written | All | Designer | User idea | Gate 1 passes; schema fields present |
+| `DEL-004` | `module-activation.md` | Module Activation Report | SKILL | Written | All | Designer | Profile | 19 ACTIVE / 4 N/A / 0 BLOCKED with reasons for every catalog module |
+| `DEL-005` | `reuse-register.csv` | Reuse audit (30 components) | Reuse reference | Written | All | Unity lead | Org repo inspection | Gate 2 passes; no invented components |
+| `DEL-006` | `mechanics.md` | Core loop, controls, rules, state model, objects, tutorial, hints, failure/recovery, mechanics | Mechanics | Written | All | Designer | Data | Mechanics acceptance criteria met |
+| `DEL-007` | `reward-map.md` | Colour ladder (6 steps) + 27 reward rows | Game feel | Written | All | Designer | Game-feel reference | Every row complete, reduced-motion version, colour step |
+| `DEL-008` | `ethics-audit.md` | Full ethics audit (`ETH-001..046`, `EQ-01..EQ-21`) | Ethics | Written | Standard/Full: full audit | Producer | All sections | All PASS, 0 open FIX, Thank You Test recorded |
+| `DEL-009` | `test-notes.md` | 112 test cases, simulators, device matrix, playtest protocol, Gate 4 scope, evidence log | QA | Written | All | QA lead | Requirements, all sections | Coverage meets Standard; HOLD stated honestly |
+| `DEL-010` | `screens-and-ui.md` | 20 screen specifications, tokens, typography, layout, components, prefab plan | UI and screens | Written | Standard/Full | UI designer | Mechanics, art | UI acceptance criteria met |
+| `DEL-011` | `levels.md` | Structure, difficulty curve, data format, 8 full samples, pipeline | Level/content | Written | If level content active | Content designer | `data/commissions.json` | Sample count 8 (Standard range 5-10); 24 commissions |
+| `DEL-012` | `narrative.md` | Premise, 24-character cast, 57 beats, mystery boxes, world changes | Narrative | Written | If narrative active | Narrative designer | `tools/fsm_story.py` | Narrative criteria met; text matches data |
+| `DEL-013` | `economy.md` | Currency, whole-game balance, unlocks, restoration tree, anti-exploit, simulator | Progression/economy | Written | If economy active | Designer | `tools/simulate_economy.py` | Economy criteria met; free-player completion proved |
+| `DEL-014` | `simulation.md` | System model | Simulation | N/A — module NOT APPLICABLE: Weave Law and socket matching are deterministic rule lookups; no time-stepped agents, schedules or resource flows exist (economy covered in `economy.md`) | Standard if active | — | — | — |
+| `DEL-015` | `ai-procedural.md` | AI/generation spec | AI/procedural | N/A — module NOT APPLICABLE: all 24 commissions, 69 recipes, 143 items and story are handcrafted and solver-validated; no procedural generation, adaptive difficulty or opponent AI | Standard if active | — | — | — |
+| `DEL-016` | `art-assets.md` | Art direction, 2.5D look system, inventory, budgets, workflow | Art | Written | Standard/Full | Art lead | `tools/build_assets.py` | Art acceptance criteria met |
+| `DEL-017` | `animation-audio.md` | 113 ANM, 80 SFX bases / 125 variants, 16 music cues / 19 outputs, 7 haptics, mixing, sound-off | Animation/audio | Written | If active | Audio lead | `tools/spec_anim.py`, `tools/spec_audio.py` | Animation/audio checklist met |
+| `DEL-018` | `monetization.md` | Ad placements, IAP, live ops | Monetization | N/A — module NOT APPLICABLE: premium one-time purchase (`ASM-003`); no ads, IAP, subscriptions or live ops exist | Standard if active | — | — | — |
+| `DEL-019` | `retention.md` | Retention layers and guardrails | Retention | N/A — module NOT APPLICABLE: single-player premium story with a definite ending and no daily return loop requested; no streaks, daily puzzles, events or notifications | Standard if active | — | — | — |
+| `DEL-020` | `technical-plan.md` | Unity 6 LTS baseline, systems, save, determinism, budgets, platforms, CI, debug strip | Unity engineering | Written | Standard/Full | Unity lead | All system sections | Technical acceptance criteria met |
+| `DEL-021` | `accessibility-localization.md` | Measurable accessibility rules, measured contrast, localization (English) | Accessibility | Written | Standard/Full | UI/accessibility lead | `tools/check_contrast.py` | A11y criteria met; contrast measured PASS |
+| `DEL-022` | `analytics-privacy.md` | 34-event schema, consent gating, funnels/KPIs, decision rules | Analytics/privacy | Written | Standard/Full if telemetry | Producer | Consent design | Analytics criteria met |
+| `DEL-023` | `release-legal.md` | Policy summary, production plan, store assets, legal/privacy, licences, 90-day plan | Release/legal | Written | Standard: checklist | Producer | Policy register | Release criteria met at checklist level |
+| `DEL-024` | `asset-engine.md` | 543 generated prompts + 91 source-only items, coverage audit | Asset prompts | Written | All (mandatory) | Art/audio lead | All specs | Coverage PASS — zero missing prompts |
+| `DEL-025` | `registers/requirements.md`, `registers/id-registry.md`, `registers/assumptions.md`, `registers/decision-log.md`, `registers/open-questions.md`, `registers/risk-register.md`, `registers/policy-register.md` | Registers | SKILL | Written | Standard/Full | Producer | All sections | 36 REQ · 24 ASM · 26 DEC · 18 OQ · 16 RSK · 14 POL · registry complete |
+| `DEL-026` | `registers/traceability.csv` | Requirement → design → system → component → asset/data → test (142 rows) | SKILL | Written | Standard | QA lead | Data + registers | Standard depth: 36 requirement rows + entity families; all refs resolve |
+| `DEL-027` | `data/catalog.json` | Items (143), recipes (69), chapters, restorations, décor, economy, aura tokens | Content | Written | Additional (referenced by modules) | Content designer | `tools/build_data.py` | Schema `fsm-catalog/1`; validator PASS |
+| `DEL-028` | `data/commissions.json` | 24 commissions with blueprint, crate, canonical weaves, hints, story refs | Content | Written | Additional | Content designer | `tools/build_data.py` | Schema `fsm-commission/1`; validator PASS |
+| `DEL-029` | `data/asset-register.csv` | 281 base visual assets with full contract fields | Art/UI | Written | Additional | Art lead | `tools/build_assets.py` | Every field populated; 2.5D tokens in prompts |
+| `DEL-030` | `deliverable-manifest.md` | This manifest | SKILL | Written | All | Producer | All files | Every item Written or N/A — reason |
+
+**Additional files referenced by active modules and present in the repository:** `reuse-register.csv` (`DEL-005`), `tools/fsm_data.py`, `tools/fsm_story.py`, `tools/verify_game_data.py`, `tools/simulate_economy.py`, `tools/check_contrast.py`, `tools/build_data.py`, `tools/build_assets.py`, `tools/build_animation_audio.py`, `tools/build_levels_doc.py`, `tools/build_narrative.py`, `tools/build_traceability.py`, `tools/build_master.py`, `tools/validate_package.py`, `tools/spec_assets.py`, `tools/spec_anim.py`, `tools/spec_audio.py`, plus `README.md` and `.gitignore` at the repository root.
+
+**Summary:** 26 deliverables Written (including the 3 data files and the manifest) · 4 N/A — reason (`simulation.md`, `ai-procedural.md`, `monetization.md`, `retention.md`) · 0 Blocked.

@@ -1,0 +1,3825 @@
+{
+ "schema": "fsm-catalog/1",
+ "generated": "2026-12-30",
+ "game": "Fashion Studio Merge — The Threads of Memory",
+ "aura_order": [
+  "SKY",
+  "EMBER",
+  "BLOOM",
+  "TIDE",
+  "MELODY",
+  "CROWN",
+  "SPARK"
+ ],
+ "auras": {
+  "SKY": {
+   "name": "Sky",
+   "hex": "#3D8FD1",
+   "glow": "#8FCBF5",
+   "ink": "#1D1A06",
+   "icon": "a swallow-wing cloud",
+   "pattern": "diagonal feather strokes",
+   "meaning": "flight, openness and freedom",
+   "adj": "sky-blue"
+  },
+  "EMBER": {
+   "name": "Ember",
+   "hex": "#B5461A",
+   "glow": "#FFA970",
+   "ink": "#FFFFFF",
+   "icon": "a small hearth flame",
+   "pattern": "zigzag embers",
+   "meaning": "warmth, home and courage",
+   "adj": "ember-orange"
+  },
+  "BLOOM": {
+   "name": "Bloom",
+   "hex": "#C24A82",
+   "glow": "#F7A8CB",
+   "ink": "#FFFFFF",
+   "icon": "a five-petal blossom",
+   "pattern": "polka petals",
+   "meaning": "youth, garden and play",
+   "adj": "blossom-pink"
+  },
+  "TIDE": {
+   "name": "Tide",
+   "hex": "#177D79",
+   "glow": "#7FD8D2",
+   "ink": "#FFFFFF",
+   "icon": "a curling wave",
+   "pattern": "horizontal wave bands",
+   "meaning": "journey, sea and calm",
+   "adj": "sea-teal"
+  },
+  "MELODY": {
+   "name": "Melody",
+   "hex": "#5E4DB8",
+   "glow": "#B3A8F2",
+   "ink": "#FFFFFF",
+   "icon": "a beamed eighth note",
+   "pattern": "curved stave lines",
+   "meaning": "music, rhythm and the memory of sound",
+   "adj": "indigo-violet"
+  },
+  "CROWN": {
+   "name": "Crown",
+   "hex": "#96660F",
+   "glow": "#F0C96A",
+   "ink": "#FFFFFF",
+   "icon": "a three-point crown",
+   "pattern": "diamond lattice",
+   "meaning": "heritage, ceremony and promise",
+   "adj": "antique-gold"
+  },
+  "SPARK": {
+   "name": "Spark",
+   "hex": "#F2C230",
+   "glow": "#FFF0A8",
+   "ink": "#2A2208",
+   "icon": "a gear with a four-point star",
+   "pattern": "small gear dots",
+   "meaning": "invention, curiosity and energy",
+   "adj": "sun-bright"
+  }
+ },
+ "grey": {
+  "hex": "#8A9099",
+  "glow": "#D5D9DE",
+  "ink": "#1D1A06",
+  "icon": "a plain blank swatch",
+  "pattern": "flat weave lines",
+  "meaning": "no aura yet - a blank waiting for a memory"
+ },
+ "weave_law": {
+  "shapes": {
+   "BLEND": {
+    "inputs": [
+     "CLOTH",
+     "CLOTH"
+    ],
+    "output": "CLOTH"
+   },
+   "TAILOR": {
+    "inputs": [
+     "CLOTH",
+     "TRIM"
+    ],
+    "output": "GARMENT"
+   },
+   "ADORN": {
+    "inputs": [
+     "TRIM",
+     "TRIM"
+    ],
+    "output": "ACCESSORY"
+   },
+   "SCARF": {
+    "inputs": [
+     "CLOTH",
+     "KEEPSAKE"
+    ],
+    "output": "ACCESSORY"
+   }
+  },
+  "aura_rule": "aura(result) = union(aura(a), aura(b)); |union| <= 2; grey items carry []",
+  "identical_pair": "forbidden (a thread paired with itself makes a knot)"
+ },
+ "items": [
+  {
+   "id": "ITM-001",
+   "name": "Homespun Linen",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "SKY"
+   ],
+   "aura_names": "Sky",
+   "grey": false,
+   "detail": "a folded bolt of pale sky-blue linen, airy weave, soft creases",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-002",
+   "name": "Lambswool",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "a rolled bolt of warm ember-orange lambswool with a fuzzy curl at the edge",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-003",
+   "name": "Mulberry Silk",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a draped square of blossom-pink mulberry silk with a glossy sheen",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-004",
+   "name": "Sailcloth",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a folded rectangle of teal sailcloth with visible canvas weave and a stitched hem",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-005",
+   "name": "Opera Satin",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "a folded bolt of indigo-violet satin with a liquid shine and a curled corner",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "RST-03",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-006",
+   "name": "Midnight Velvet",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "a rolled bolt of deep antique-gold-trimmed midnight velvet with a soft nap",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "RST-04",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-007",
+   "name": "Tinker's Twill",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a folded bolt of golden twill stamped with tiny gear dots and neat stitches",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "RST-06",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-008",
+   "name": "Standard-Issue Flannel",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a folded square of plain grey flannel with a blank paper tag, no ornament",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "RST-06",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-009",
+   "name": "Firefly Tulle",
+   "kind": "CLOTH",
+   "tier": "BASE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a puff of blossom-pink tulle speckled with tiny glowing dots like fireflies",
+   "flavour": "A base cloth on the studio shelf.",
+   "source": "RST-07",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-010",
+   "name": "Ribbon",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "SKY"
+   ],
+   "aura_names": "Sky",
+   "grey": false,
+   "detail": "a loose sky-blue satin ribbon tied in a gentle curl",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-011",
+   "name": "Brass Button",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "a round ember-orange brass button with a warm rim and four thread holes",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-012",
+   "name": "Lace Trim",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a short scalloped strip of blossom-pink lace with a tiny flower motif in each scallop",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-013",
+   "name": "Sail Thread",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a spool of teal sail thread with a loose end curling out",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "START",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-014",
+   "name": "Feather Trim",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "SKY"
+   ],
+   "aura_names": "Sky",
+   "grey": false,
+   "detail": "a short sky-blue feather trim with three soft overlapping feathers",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-01",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-015",
+   "name": "Leather Cord",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "a coiled ember-orange leather cord with a brass tip",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-01",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-016",
+   "name": "Petal Button",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a blossom-pink button carved like a five-petal flower",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-02",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-017",
+   "name": "Pearl Button",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a teal-tinted pearl button with a soft rainbow sheen",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-02",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-018",
+   "name": "Bow Tie",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "an indigo-violet opera bow tie, neatly folded with a centre knot",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-03",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-019",
+   "name": "Gold Thread",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "a spool of antique-gold thread with a glinting loose end",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-04",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-020",
+   "name": "Bell Button",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "a small indigo-violet button shaped like a tiny bell with a clapper",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-05",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-021",
+   "name": "Crest Button",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "an antique-gold button embossed with a three-point crest",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-05",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-022",
+   "name": "Copper Wire",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a neat coil of bright golden copper wire with a striped spark pattern",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-06",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-023",
+   "name": "Gear Button",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a sun-yellow button shaped like a small cog with a star centre",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-06",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-024",
+   "name": "Standard-Issue Grey Thread",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a spool of plain grey thread with a blank paper label, no sheen",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-06",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-025",
+   "name": "Heirloom Lace",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "a strip of antique-gold heirloom lace with diamond lattice and a scalloped edge",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-07",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-026",
+   "name": "Star Sequins",
+   "kind": "TRIM",
+   "tier": "BASE",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a small tin of sun-yellow star-shaped sequins spilling a few sparkles",
+   "flavour": "A base trim on the studio shelf.",
+   "source": "RST-07",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-027",
+   "name": "Grandma's Sewing Thimble",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "a small brass thimble with a ring of flower dents, glowing faintly ember-orange",
+   "flavour": "Still warm from her hand.",
+   "source": "KEEPSAKE:CMS-01-01",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-028",
+   "name": "First-Day Harbour Stamp",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a teal ink postmark stamp with a tiny wave and a date bar",
+   "flavour": "The first letter he ever stamped.",
+   "source": "KEEPSAKE:CMS-01-02",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-029",
+   "name": "First-Solo Wing Pin",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "SKY"
+   ],
+   "aura_names": "Sky",
+   "grey": false,
+   "detail": "a pair of sky-blue enamel pilot wings on a small silver pin",
+   "flavour": "From the morning the sky first belonged to him.",
+   "source": "KEEPSAKE:CMS-01-03",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-030",
+   "name": "Pressed Marigold",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a pressed pink marigold flower sealed in a small glass slide",
+   "flavour": "From her mother's stall.",
+   "source": "KEEPSAKE:CMS-01-04",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-031",
+   "name": "Ferry-Bell Token",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a round teal ferry token with a raised bell and wave",
+   "flavour": "Good for one crossing, kept for a lifetime.",
+   "source": "KEEPSAKE:CMS-01-05",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-032",
+   "name": "First Lantern Wick",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "a curled ember-orange wick in a tiny brass holder, tipped with a soft glow",
+   "flavour": "From the first lantern he ever lit.",
+   "source": "KEEPSAKE:CMS-01-06",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-033",
+   "name": "Teacher's Violin String",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "a coiled indigo-violet violin string with a tiny tied knot",
+   "flavour": "The string she tied a bow with on his first lesson.",
+   "source": "KEEPSAKE:CMS-02-01",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-034",
+   "name": "First-Recital Ribbon",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a blossom-pink ribbon rosette, slightly worn at the knot",
+   "flavour": "From the first time she danced in front of anyone.",
+   "source": "KEEPSAKE:CMS-02-02",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-035",
+   "name": "Opening-Night Playbill",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "a folded indigo-violet playbill with a small gold star and no text",
+   "flavour": "From the night the curtain first rose for her.",
+   "source": "KEEPSAKE:CMS-02-03",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-036",
+   "name": "Civic Seal of Veloria",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "a round antique-gold seal with a raised castle-and-needle crest",
+   "flavour": "The city's promise, pressed in wax.",
+   "source": "KEEPSAKE:CMS-02-04",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-037",
+   "name": "Palace Archive Key",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "an antique-gold key with a heart-shaped bow and a tiny book charm",
+   "flavour": "It opens the drawer where the old patterns sleep.",
+   "source": "KEEPSAKE:CMS-02-05",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-038",
+   "name": "First Choir Bell",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "a small indigo-violet hand bell with a star cut into its rim",
+   "flavour": "The note the choir learned first.",
+   "source": "KEEPSAKE:CMS-02-06",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-039",
+   "name": "Toy Wind-Up Propeller",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a sun-yellow toy propeller on a brass wind-up key",
+   "flavour": "It never flew, but it always tried.",
+   "source": "KEEPSAKE:CMS-03-01",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-040",
+   "name": "Father's Workshop Brass Tag",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "a small ember-orange brass name tag, rounded at the corners",
+   "flavour": "The tag his father wore at the bench.",
+   "source": "KEEPSAKE:CMS-03-02",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-041",
+   "name": "Glass Lamp Chimney",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a clear glass lamp chimney with a golden edge that catches the light",
+   "flavour": "The glass that held the lamp's spark.",
+   "source": "KEEPSAKE:CMS-03-03",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-042",
+   "name": "Sunday Ferry Ticket",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a teal paper ferry ticket with a punched hole and a small wave print",
+   "flavour": "One Sunday crossing, kept every week.",
+   "source": "KEEPSAKE:CMS-03-04",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-043",
+   "name": "Tuning Bell from the Harbour Choir",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "a small indigo-violet tuning bell on a ribbon loop",
+   "flavour": "It rings the note that starts the service.",
+   "source": "KEEPSAKE:CMS-03-05",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-044",
+   "name": "Founder's Crown Button",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "an antique-gold button with a tiny crown and the Evenhem loom mark",
+   "flavour": "From Evenhem's very first Standard Issue coat.",
+   "source": "KEEPSAKE:CMS-03-06",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-045",
+   "name": "Pressed Playground Daisy",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a pressed blossom-pink daisy between two small glass squares",
+   "flavour": "Picked on the first day of school.",
+   "source": "KEEPSAKE:CMS-04-01",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-046",
+   "name": "Harbour Charter Seal",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "an antique-gold seal stamped with a ship's wheel and a crown",
+   "flavour": "The fleet's oldest promise.",
+   "source": "KEEPSAKE:CMS-04-02",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-047",
+   "name": "Lightning Rod Tip",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a small sun-yellow copper rod tip with a forked point and a faint hum",
+   "flavour": "The tip that caught the first storm.",
+   "source": "KEEPSAKE:CMS-04-03",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-048",
+   "name": "Hand-Crank Tune Pin",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "an indigo-violet music-box pin with a tiny brass handle",
+   "flavour": "The pin that plays 'Veloria's Waltz'.",
+   "source": "KEEPSAKE:CMS-04-04",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-049",
+   "name": "Mother's Firefly Button",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a blossom-pink button with a tiny golden firefly painted on it",
+   "flavour": "She sewed it onto his first coat.",
+   "source": "KEEPSAKE:CMS-04-05",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-050",
+   "name": "Childhood Flower Crown",
+   "kind": "KEEPSAKE",
+   "tier": "KEEPSAKE",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a small ring of pressed blossom-pink flowers tied with ribbon",
+   "flavour": "The crown she wore in the palace garden at seven.",
+   "source": "KEEPSAKE:CMS-04-06",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-051",
+   "name": "Blossom Apron",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a blossom-pink silk apron with a scalloped lace hem and a daisy pocket",
+   "flavour": "Spring arrives at the studio door.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-052",
+   "name": "Thimble-Warm Scarf",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "an ember-orange wool scarf pinned with a small brass thimble brooch",
+   "flavour": "Warm as a hand on your shoulder.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-053",
+   "name": "Storm-Sail Cloth",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "EMBER",
+    "TIDE"
+   ],
+   "aura_names": "Ember + Tide",
+   "grey": false,
+   "detail": "a folded bolt of ember-and-teal cloth, canvas weave with a soft wool edge",
+   "flavour": "Salt outside, warmth inside.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-054",
+   "name": "Harbour Postman's Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "EMBER",
+    "TIDE"
+   ],
+   "aura_names": "Ember + Tide",
+   "grey": false,
+   "detail": "an ember-and-teal hooded postman's coat with stitched sail-thread seams and a bright brass buckle",
+   "flavour": "Every letter arrives warm.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-055",
+   "name": "Postmark Pouch",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a small teal sailcloth mail pouch with a wave postmark stamp on the flap",
+   "flavour": "For the last delivery, and the first.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-056",
+   "name": "Aviator Twill",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "SKY",
+    "EMBER"
+   ],
+   "aura_names": "Sky + Ember",
+   "grey": false,
+   "detail": "a folded bolt of sky-blue and ember-orange twill with a diagonal weave",
+   "flavour": "The cloth remembers the rooftop line and the stove.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-057",
+   "name": "Flight Jacket",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "SKY",
+    "EMBER"
+   ],
+   "aura_names": "Sky + Ember",
+   "grey": false,
+   "detail": "a sky-blue and ember-orange flight jacket with a soft shearling collar and leather cord ties",
+   "flavour": "The cockpit is warm; the sky is wide.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-058",
+   "name": "Windblown Scarf",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "SKY"
+   ],
+   "aura_names": "Sky",
+   "grey": false,
+   "detail": "a sky-blue ribbon scarf trimmed with three soft feathers and a small knot ring",
+   "flavour": "It flutters even indoors.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-059",
+   "name": "Garden-Dew Silk",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "BLOOM",
+    "TIDE"
+   ],
+   "aura_names": "Bloom + Tide",
+   "grey": false,
+   "detail": "a folded bolt of blossom-pink and teal cloth, glossy silk woven over canvas",
+   "flavour": "Morning dew on a garden after winter.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-060",
+   "name": "Market-Day Dress",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "BLOOM",
+    "TIDE"
+   ],
+   "aura_names": "Bloom + Tide",
+   "grey": false,
+   "detail": "a blossom-pink and teal market dress with a lace-trimmed skirt and a ribbon sash",
+   "flavour": "The stall opens; the street smiles.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-061",
+   "name": "Petal Brooch",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "BLOOM"
+   ],
+   "aura_names": "Bloom",
+   "grey": false,
+   "detail": "a blossom-pink brooch: a carved petal button set on a scalloped lace rosette",
+   "flavour": "A little flower for the lapel.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-062",
+   "name": "Sea-Breeze Cloth",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "SKY",
+    "TIDE"
+   ],
+   "aura_names": "Sky + Tide",
+   "grey": false,
+   "detail": "a folded bolt of sky-blue and teal cloth, airy linen over stiff canvas",
+   "flavour": "Sky on open water.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-063",
+   "name": "Ferrywoman's Greatcoat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "SKY",
+    "TIDE"
+   ],
+   "aura_names": "Sky + Tide",
+   "grey": false,
+   "detail": "a sky-blue and teal greatcoat with wide lapels, sail-thread buttons and a storm collar",
+   "flavour": "Built for the crossing, made for the view.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-064",
+   "name": "Gull-Feather Pin",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "SKY",
+    "TIDE"
+   ],
+   "aura_names": "Sky + Tide",
+   "grey": false,
+   "detail": "a sky-blue and teal pin: a pearl button holding a gull's feather in place",
+   "flavour": "A knot of harbour pearls and a gull's feather.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-065",
+   "name": "Hearth-Garden Wool",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "EMBER",
+    "BLOOM"
+   ],
+   "aura_names": "Ember + Bloom",
+   "grey": false,
+   "detail": "a folded bolt of ember-orange and blossom-pink cloth, fuzzy wool with a silk sheen",
+   "flavour": "A hearth with a garden beside it.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-066",
+   "name": "Lantern-Festival Cape",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "EMBER",
+    "BLOOM"
+   ],
+   "aura_names": "Ember + Bloom",
+   "grey": false,
+   "detail": "an ember-orange and blossom-pink festival cape with a lace collar and warm golden clasp",
+   "flavour": "Light for the first festival in years.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-067",
+   "name": "Flame-Feather Charm",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "SKY",
+    "EMBER"
+   ],
+   "aura_names": "Sky + Ember",
+   "grey": false,
+   "detail": "an ember-orange and sky-blue charm: a small flame-shaped bead on a leather cord with a feather",
+   "flavour": "A spark that wants to rise.",
+   "source": "RCP",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-068",
+   "name": "Resonance Satin",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "EMBER",
+    "MELODY"
+   ],
+   "aura_names": "Ember + Melody",
+   "grey": false,
+   "detail": "a folded bolt of ember-orange and indigo-violet cloth, satin over warm wool",
+   "flavour": "Warm wood and singing strings.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-069",
+   "name": "Sonata Vest",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "EMBER",
+    "MELODY"
+   ],
+   "aura_names": "Ember + Melody",
+   "grey": false,
+   "detail": "an ember-orange and indigo-violet waistcoat with a sweetheart neckline and leather cord buttons",
+   "flavour": "Every stitch hums her old tune.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-070",
+   "name": "Violin-String Sash",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "MELODY"
+   ],
+   "aura_names": "Melody",
+   "grey": false,
+   "detail": "an indigo-violet opera sash with a coiled string brooch at the hip",
+   "flavour": "It hums when he walks.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-071",
+   "name": "Waltz Satin",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "BLOOM",
+    "MELODY"
+   ],
+   "aura_names": "Bloom + Melody",
+   "grey": false,
+   "detail": "a folded bolt of indigo-violet and blossom-pink satin with a rippling sheen",
+   "flavour": "A garden that dances.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-072",
+   "name": "Dancing-Garden Tutu",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "BLOOM",
+    "MELODY"
+   ],
+   "aura_names": "Bloom + Melody",
+   "grey": false,
+   "detail": "an indigo-violet and blossom-pink tutu with layered lace petals and a satin waist",
+   "flavour": "Every step makes the flowers turn.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-073",
+   "name": "Petal-Bow Brooch",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "BLOOM",
+    "MELODY"
+   ],
+   "aura_names": "Bloom + Melody",
+   "grey": false,
+   "detail": "a blossom-pink and indigo-violet brooch: an opera bow tied around a petal button",
+   "flavour": "A bow of petals for the sash.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-074",
+   "name": "Court Opera Velvet",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "MELODY",
+    "CROWN"
+   ],
+   "aura_names": "Melody + Crown",
+   "grey": false,
+   "detail": "a folded bolt of indigo-violet and antique-gold cloth, deep velvet with a satin edge",
+   "flavour": "A voice that fills a gilded hall.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-075",
+   "name": "Gilded Stage Gown",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "MELODY",
+    "CROWN"
+   ],
+   "aura_names": "Melody + Crown",
+   "grey": false,
+   "detail": "an indigo-violet and antique-gold stage gown with a sweeping train and gold-thread embroidery",
+   "flavour": "Curtain up.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-076",
+   "name": "Gilded Bow Brooch",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "MELODY",
+    "CROWN"
+   ],
+   "aura_names": "Melody + Crown",
+   "grey": false,
+   "detail": "an indigo-violet and antique-gold brooch: an opera bow wrapped in a gold-thread band",
+   "flavour": "A gilded bow at the neckline.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-077",
+   "name": "Velvet Hearth",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "EMBER",
+    "CROWN"
+   ],
+   "aura_names": "Ember + Crown",
+   "grey": false,
+   "detail": "a folded bolt of ember-orange and antique-gold cloth, velvet backed with warm wool",
+   "flavour": "Warmth and dignity together.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-078",
+   "name": "Mayor's Ceremonial Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "EMBER",
+    "CROWN"
+   ],
+   "aura_names": "Ember + Crown",
+   "grey": false,
+   "detail": "an ember-orange and antique-gold ceremonial coat with gold-thread frogs and a velvet collar",
+   "flavour": "For every citizen, and for the office.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-079",
+   "name": "Crest Chain",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "CROWN"
+   ],
+   "aura_names": "Crown",
+   "grey": false,
+   "detail": "an antique-gold chain of office made of gold thread and a crest button medallion",
+   "flavour": "A chain of office, woven not forged.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-080",
+   "name": "Palace-Sky Velvet",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "SKY",
+    "CROWN"
+   ],
+   "aura_names": "Sky + Crown",
+   "grey": false,
+   "detail": "a folded bolt of sky-blue and antique-gold cloth, velvet with a linen lining",
+   "flavour": "Open sky over a long memory.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-081",
+   "name": "Archivist's Heritage Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "SKY",
+    "CROWN"
+   ],
+   "aura_names": "Sky + Crown",
+   "grey": false,
+   "detail": "a sky-blue and antique-gold long coat with a crest-button placket and a high velvet collar",
+   "flavour": "The palace remembers.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-082",
+   "name": "Palace-Feather Pin",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "SKY",
+    "CROWN"
+   ],
+   "aura_names": "Sky + Crown",
+   "grey": false,
+   "detail": "a sky-blue and antique-gold pin: a crest button holding a pale feather",
+   "flavour": "A royal feather, light as paper.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-083",
+   "name": "Kite-Song Satin",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "SKY",
+    "MELODY"
+   ],
+   "aura_names": "Sky + Melody",
+   "grey": false,
+   "detail": "a folded bolt of sky-blue and indigo-violet cloth, satin over airy linen",
+   "flavour": "A kite that sings.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-084",
+   "name": "Choir-Banner Cape",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "SKY",
+    "MELODY"
+   ],
+   "aura_names": "Sky + Melody",
+   "grey": false,
+   "detail": "a sky-blue and indigo-violet parade cape with a wide bow-tie collar and ribbon tails",
+   "flavour": "The parade turns the corner.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-085",
+   "name": "Swallow-Bell Pin",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "SKY",
+    "MELODY"
+   ],
+   "aura_names": "Sky + Melody",
+   "grey": false,
+   "detail": "a sky-blue and indigo-violet pin: a bell button and a swallow's feather on a ribbon loop",
+   "flavour": "Small bells on a swallow's wing.",
+   "source": "RCP",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-086",
+   "name": "Aero Twill",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "SKY",
+    "SPARK"
+   ],
+   "aura_names": "Sky + Spark",
+   "grey": false,
+   "detail": "a folded bolt of sky-blue and sun-yellow twill with neat stitched gear-dot seams",
+   "flavour": "A flying machine that really flies.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-087",
+   "name": "Little Inventor's Flight Suit",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "SKY",
+    "SPARK"
+   ],
+   "aura_names": "Sky + Spark",
+   "grey": false,
+   "detail": "a sky-blue and sun-yellow flight suit with copper-wire piping and a wind-up key pocket",
+   "flavour": "For the first flight of the Kite-Balloon.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-088",
+   "name": "Propeller Brooch",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "SPARK"
+   ],
+   "aura_names": "Spark",
+   "grey": false,
+   "detail": "a sun-yellow brooch: a gear button with three copper-wire propeller blades",
+   "flavour": "It turns when you run.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-089",
+   "name": "Rekindled Work Apron",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "EMBER"
+   ],
+   "aura_names": "Ember",
+   "grey": false,
+   "detail": "a warm ember-orange work apron with a grey flannel back and brass buttons, colour leading from the front",
+   "flavour": "Grey cloth, warm heart.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-090",
+   "name": "Window-Box Charm",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "EMBER",
+    "BLOOM"
+   ],
+   "aura_names": "Ember + Bloom",
+   "grey": false,
+   "detail": "an ember-orange and blossom-pink charm: a petal button hanging from a leather cord",
+   "flavour": "A bit of Mum's window-box.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-091",
+   "name": "Copper-Hearth Twill",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "EMBER",
+    "SPARK"
+   ],
+   "aura_names": "Ember + Spark",
+   "grey": false,
+   "detail": "a folded bolt of ember-orange and sun-yellow cloth, twill backed with warm wool",
+   "flavour": "A warm glow that never burns out.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-092",
+   "name": "Lamplighter's Glow Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "EMBER",
+    "SPARK"
+   ],
+   "aura_names": "Ember + Spark",
+   "grey": false,
+   "detail": "an ember-orange and sun-yellow lamplighter's coat with copper-wire edging that glows softly",
+   "flavour": "It lights the way without a flame.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-093",
+   "name": "Ember-Spark Clasp",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "EMBER",
+    "SPARK"
+   ],
+   "aura_names": "Ember + Spark",
+   "grey": false,
+   "detail": "an ember-orange and sun-yellow clasp: a brass button bound with coiled copper wire",
+   "flavour": "A little ember at the collar.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-094",
+   "name": "Sunday Harbour Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "TIDE"
+   ],
+   "aura_names": "Tide",
+   "grey": false,
+   "detail": "a teal-trimmed Sunday coat with a plain grey flannel back and stitched sail-thread edges",
+   "flavour": "Under the uniform, the harbour.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-095",
+   "name": "Sunday Ferry Charm",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "TIDE",
+    "SPARK"
+   ],
+   "aura_names": "Tide + Spark",
+   "grey": false,
+   "detail": "a teal and sun-yellow charm: a pearl button beside a tiny gear like a ferry timetable",
+   "flavour": "Every Sunday at nine.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-096",
+   "name": "Sea-Song Satin",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "TIDE",
+    "MELODY"
+   ],
+   "aura_names": "Tide + Melody",
+   "grey": false,
+   "detail": "a folded bolt of teal and indigo-violet cloth, satin with a canvas hem",
+   "flavour": "Waves that hum a lullaby.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-097",
+   "name": "Harbour Chorister's Dress",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "TIDE",
+    "MELODY"
+   ],
+   "aura_names": "Tide + Melody",
+   "grey": false,
+   "detail": "a teal and indigo-violet choir dress with a satin bow collar and wave-stitched hem",
+   "flavour": "The evening service begins.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-098",
+   "name": "Wave-Bow Brooch",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "TIDE",
+    "MELODY"
+   ],
+   "aura_names": "Tide + Melody",
+   "grey": false,
+   "detail": "a teal and indigo-violet brooch: a bow tied through a sea-pearl button",
+   "flavour": "It rings when the choir breathes.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-099",
+   "name": "Court-Tinker Velvet",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "CROWN",
+    "SPARK"
+   ],
+   "aura_names": "Crown + Spark",
+   "grey": false,
+   "detail": "a folded bolt of antique-gold and sun-yellow cloth, deep velvet with a twill edge",
+   "flavour": "Heritage and invention.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-100",
+   "name": "Reformer's Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "CROWN",
+    "SPARK"
+   ],
+   "aura_names": "Crown + Spark",
+   "grey": false,
+   "detail": "an antique-gold and sun-yellow long coat with gold-thread cuffs and a gear-shaped pocket watch",
+   "flavour": "The past and the future, sewn together.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-101",
+   "name": "Crown-Spark Clasp",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "CROWN",
+    "SPARK"
+   ],
+   "aura_names": "Crown + Spark",
+   "grey": false,
+   "detail": "an antique-gold and sun-yellow clasp: a crest button wound with bright copper wire",
+   "flavour": "A clasp that snaps and sparks.",
+   "source": "RCP",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-102",
+   "name": "Meadow-Sky Silk",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "SKY",
+    "BLOOM"
+   ],
+   "aura_names": "Sky + Bloom",
+   "grey": false,
+   "detail": "a folded bolt of sky-blue and blossom-pink cloth, linen over luminous silk",
+   "flavour": "Kites over the flower beds.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-103",
+   "name": "Schoolteacher's Meadow Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "SKY",
+    "BLOOM"
+   ],
+   "aura_names": "Sky + Bloom",
+   "grey": false,
+   "detail": "a sky-blue and blossom-pink schoolteacher's coat with a lace-trimmed collar and kite-tail ribbons",
+   "flavour": "For the first day of school, again.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-104",
+   "name": "Dew-Petal Pin",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "BLOOM",
+    "TIDE"
+   ],
+   "aura_names": "Bloom + Tide",
+   "grey": false,
+   "detail": "a blossom-pink and teal pin: a petal button with a teal thread drop of dew",
+   "flavour": "A petal with a drop of morning.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-105",
+   "name": "Fleet Velvet",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "TIDE",
+    "CROWN"
+   ],
+   "aura_names": "Tide + Crown",
+   "grey": false,
+   "detail": "a folded bolt of teal and antique-gold cloth, velvet over canvas",
+   "flavour": "The fleet and the crown.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-106",
+   "name": "Admiral's Greatcoat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "TIDE",
+    "CROWN"
+   ],
+   "aura_names": "Tide + Crown",
+   "grey": false,
+   "detail": "a teal and antique-gold admiral's greatcoat with heirloom-lace epaulettes and anchor buttons",
+   "flavour": "For the harbour's oldest promise.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-107",
+   "name": "Admiral's Clasp",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "TIDE",
+    "CROWN"
+   ],
+   "aura_names": "Tide + Crown",
+   "grey": false,
+   "detail": "a teal and antique-gold clasp: gold thread wrapped around a pearl button",
+   "flavour": "Sea-worn gold and pearl.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-108",
+   "name": "Storm-Spark Twill",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "TIDE",
+    "SPARK"
+   ],
+   "aura_names": "Tide + Spark",
+   "grey": false,
+   "detail": "a folded bolt of teal and sun-yellow cloth, twill over storm canvas",
+   "flavour": "Storm waves lit by lightning.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-109",
+   "name": "Lightkeeper's Storm Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "TIDE",
+    "SPARK"
+   ],
+   "aura_names": "Tide + Spark",
+   "grey": false,
+   "detail": "a teal and sun-yellow storm coat with star-sequin flashes on the shoulders and a deep hood",
+   "flavour": "For a lighthouse that runs on lightning.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-110",
+   "name": "Storm-Vane Pin",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "SKY",
+    "SPARK"
+   ],
+   "aura_names": "Sky + Spark",
+   "grey": false,
+   "detail": "a sky-blue and sun-yellow pin: a feather weather-vane on a small gear base",
+   "flavour": "It points to the storm.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-111",
+   "name": "Clockwork Satin",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "MELODY",
+    "SPARK"
+   ],
+   "aura_names": "Melody + Spark",
+   "grey": false,
+   "detail": "a folded bolt of indigo-violet and sun-yellow cloth, satin with a clockwork twill edge",
+   "flavour": "A song that winds itself.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-112",
+   "name": "Music-Box Maker's Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "MELODY",
+    "SPARK"
+   ],
+   "aura_names": "Melody + Spark",
+   "grey": false,
+   "detail": "an indigo-violet and sun-yellow coat with copper-wire scrollwork and a tiny keyhole lapel",
+   "flavour": "Every pocket keeps time.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-113",
+   "name": "Music-Box Bow Pin",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "MELODY",
+    "SPARK"
+   ],
+   "aura_names": "Melody + Spark",
+   "grey": false,
+   "detail": "an indigo-violet and sun-yellow pin: an opera bow with a small gear as its knot",
+   "flavour": "A bow that ticks in tune.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-114",
+   "name": "Firefly Silk",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "BLOOM",
+    "SPARK"
+   ],
+   "aura_names": "Bloom + Spark",
+   "grey": false,
+   "detail": "a folded bolt of blossom-pink and sun-yellow cloth, glowing tulle over soft twill",
+   "flavour": "Fireflies over a summer garden.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-115",
+   "name": "Firefly Garden Coat",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "BLOOM",
+    "SPARK"
+   ],
+   "aura_names": "Bloom + Spark",
+   "grey": false,
+   "detail": "a blossom-pink and sun-yellow evening coat with glowing sequins scattered like fireflies",
+   "flavour": "The coat his mother would have made.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-116",
+   "name": "Firefly Petal Pin",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "BLOOM",
+    "SPARK"
+   ],
+   "aura_names": "Bloom + Spark",
+   "grey": false,
+   "detail": "a blossom-pink and sun-yellow pin: a petal button ringed with tiny star sequins",
+   "flavour": "Petals with a little firelight.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-117",
+   "name": "Coronation Garden Velvet",
+   "kind": "CLOTH",
+   "tier": "REFINED",
+   "aura": [
+    "BLOOM",
+    "CROWN"
+   ],
+   "aura_names": "Bloom + Crown",
+   "grey": false,
+   "detail": "a folded bolt of blossom-pink and antique-gold cloth, velvet under glowing tulle",
+   "flavour": "A crown of flowers.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-118",
+   "name": "Little Isolde's Flower-Crown Dress",
+   "kind": "GARMENT",
+   "tier": "GARMENT",
+   "aura": [
+    "BLOOM",
+    "CROWN"
+   ],
+   "aura_names": "Bloom + Crown",
+   "grey": false,
+   "detail": "a blossom-pink and antique-gold childhood dress with a heirloom-lace collar and a skirt that opens like petals",
+   "flavour": "The dress Odette made first.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-119",
+   "name": "Heirloom-Petal Ribbon",
+   "kind": "ACCESSORY",
+   "tier": "ACCESSORY",
+   "aura": [
+    "BLOOM",
+    "CROWN"
+   ],
+   "aura_names": "Bloom + Crown",
+   "grey": false,
+   "detail": "a blossom-pink and antique-gold ribbon: heirloom lace tied through a petal button",
+   "flavour": "The ribbon that held her flower crown.",
+   "source": "RCP",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-120",
+   "name": "Apprentice's Apron",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a blossom-pink silk apron over an ember-orange wool scarf, pinned with a brass thimble, worn by a smiling young apprentice",
+   "flavour": "Mira's first piece: blooming at the door, warm at the heart.",
+   "source": "OUTFIT:CMS-01-01",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-121",
+   "name": "Harbour Postman",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "an ember-and-teal hooded postman's coat with a teal mail-pouch satchel and a wave postmark pin",
+   "flavour": "Forty years of letters, delivered warm.",
+   "source": "OUTFIT:CMS-01-02",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-122",
+   "name": "Skybound Aviator",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a sky-and-ember flight jacket with a windblown feathered scarf and a wing pin at the collar",
+   "flavour": "The sky remembers him.",
+   "source": "OUTFIT:CMS-01-03",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-123",
+   "name": "Marigold Market Dress",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a blossom-and-teal market dress with a petal brooch and a pressed marigold pinned at the heart",
+   "flavour": "The first garden after winter.",
+   "source": "OUTFIT:CMS-01-04",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-124",
+   "name": "Harbour Ferrywoman",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a sky-and-teal greatcoat with a gull-feather pin and a ferry-bell token at the lapel",
+   "flavour": "Sky on open water.",
+   "source": "OUTFIT:CMS-01-05",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-125",
+   "name": "Colour-Lantern Cape",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "an ember-and-bloom festival cape with a flame-feather charm and a glowing lantern wick pin",
+   "flavour": "The Colour Lanterns burn again.",
+   "source": "OUTFIT:CMS-01-06",
+   "chapter": 1
+  },
+  {
+   "id": "ITM-126",
+   "name": "Echoing Sonata",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "an ember-and-violet waistcoat with a violin-string sash and a coiled string brooch",
+   "flavour": "Her tune, played again.",
+   "source": "OUTFIT:CMS-02-01",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-127",
+   "name": "Dancing Garden",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a violet-and-blossom tutu with a petal-bow brooch and a recital ribbon at the waist",
+   "flavour": "She dances again.",
+   "source": "OUTFIT:CMS-02-02",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-128",
+   "name": "Gilded Aria",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a violet-and-gold stage gown with a gilded bow brooch and a playbill pinned at the heart",
+   "flavour": "The curtain rises.",
+   "source": "OUTFIT:CMS-02-03",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-129",
+   "name": "Velvet Civic",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "an ember-and-gold ceremonial coat with a crest chain and the civic seal at the heart",
+   "flavour": "Warmth and dignity for every citizen.",
+   "source": "OUTFIT:CMS-02-04",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-130",
+   "name": "Keeper of Threads",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a sky-and-gold heritage coat with a palace-feather pin and an archive key at the heart",
+   "flavour": "The palace remembers.",
+   "source": "OUTFIT:CMS-02-05",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-131",
+   "name": "Parade of Song",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a sky-and-violet banner cape with a swallow-bell pin and the choir's first bell at the collar",
+   "flavour": "The parade turns the corner singing.",
+   "source": "OUTFIT:CMS-02-06",
+   "chapter": 2
+  },
+  {
+   "id": "ITM-132",
+   "name": "Little Inventor's Wings",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a sky-and-yellow flight suit with a propeller brooch and a wind-up propeller pinned at the chest",
+   "flavour": "It really, truly flies.",
+   "source": "OUTFIT:CMS-03-01",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-133",
+   "name": "Workshop Rekindled",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "an ember work apron with a window-box charm and a brass workshop tag at the heart",
+   "flavour": "Grey cloth, warm heart.",
+   "source": "OUTFIT:CMS-03-02",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-134",
+   "name": "Lamplighter's Glow",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "an ember-and-yellow glow coat with an ember-spark clasp and a glass lamp chimney at the collar",
+   "flavour": "A glow that never burns out.",
+   "source": "OUTFIT:CMS-03-03",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-135",
+   "name": "Sunday-Out Coat",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a teal Sunday coat with a ferry charm and a punched ferry ticket at the heart",
+   "flavour": "Under the uniform, the harbour.",
+   "source": "OUTFIT:CMS-03-04",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-136",
+   "name": "Chorister's Tide-Song",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a teal-and-violet choir dress with a wave-bow brooch and a tuning bell at the collar",
+   "flavour": "Waves that hum a lullaby.",
+   "source": "OUTFIT:CMS-03-05",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-137",
+   "name": "Gala Reformer",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a gold-and-yellow long coat with a crown-spark clasp and a founder's crown button at the heart",
+   "flavour": "The past and the future, sewn together.",
+   "source": "OUTFIT:CMS-03-06",
+   "chapter": 3
+  },
+  {
+   "id": "ITM-138",
+   "name": "First-Day Meadow",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a sky-and-blossom schoolteacher's coat with a dew-petal pin and a pressed daisy at the heart",
+   "flavour": "Kites over the flower beds.",
+   "source": "OUTFIT:CMS-04-01",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-139",
+   "name": "Admiral of the Harbour",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a teal-and-gold greatcoat with an admiral's clasp and a harbour charter seal at the lapel",
+   "flavour": "The fleet and the crown.",
+   "source": "OUTFIT:CMS-04-02",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-140",
+   "name": "Storm-Light Keeper",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a teal-and-yellow storm coat with a storm-vane pin and a lightning rod tip at the collar",
+   "flavour": "Storm waves lit by lightning.",
+   "source": "OUTFIT:CMS-04-03",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-141",
+   "name": "Music-Box Waltz",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a violet-and-yellow coat with a music-box bow pin and a hand-crank tune pin at the heart",
+   "flavour": "A song that winds itself.",
+   "source": "OUTFIT:CMS-04-04",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-142",
+   "name": "Firefly Garden",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a blossom-and-yellow evening coat with a firefly petal pin and a firefly button at the heart",
+   "flavour": "Fireflies over his mother's garden.",
+   "source": "OUTFIT:CMS-04-05",
+   "chapter": 4
+  },
+  {
+   "id": "ITM-143",
+   "name": "The Flower-Crown Dress",
+   "kind": "OUTFIT",
+   "tier": "OUTFIT",
+   "aura": [],
+   "aura_names": "Grey (no aura)",
+   "grey": true,
+   "detail": "a blossom-and-gold childhood dress with a heirloom-petal ribbon and a flower crown in the hair",
+   "flavour": "The dress that started everything.",
+   "source": "OUTFIT:CMS-04-06",
+   "chapter": 4
+  }
+ ],
+ "recipes": [
+  {
+   "id": "RCP-001",
+   "shape": "TAILOR",
+   "commission": "CMS-01-01",
+   "ingredients": [
+    "ITM-003",
+    "ITM-012"
+   ],
+   "ingredient_names": [
+    "Mulberry Silk",
+    "Lace Trim"
+   ],
+   "result": "ITM-051",
+   "result_name": "Blossom Apron",
+   "result_aura": [
+    "BLOOM"
+   ]
+  },
+  {
+   "id": "RCP-002",
+   "shape": "SCARF",
+   "commission": "CMS-01-01",
+   "ingredients": [
+    "ITM-002",
+    "ITM-027"
+   ],
+   "ingredient_names": [
+    "Lambswool",
+    "Grandma's Sewing Thimble"
+   ],
+   "result": "ITM-052",
+   "result_name": "Thimble-Warm Scarf",
+   "result_aura": [
+    "EMBER"
+   ]
+  },
+  {
+   "id": "RCP-003",
+   "shape": "BLEND",
+   "commission": "CMS-01-02",
+   "ingredients": [
+    "ITM-004",
+    "ITM-002"
+   ],
+   "ingredient_names": [
+    "Sailcloth",
+    "Lambswool"
+   ],
+   "result": "ITM-053",
+   "result_name": "Storm-Sail Cloth",
+   "result_aura": [
+    "EMBER",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-004",
+   "shape": "TAILOR",
+   "commission": "CMS-01-02",
+   "ingredients": [
+    "ITM-053",
+    "ITM-013"
+   ],
+   "ingredient_names": [
+    "Storm-Sail Cloth",
+    "Sail Thread"
+   ],
+   "result": "ITM-054",
+   "result_name": "Harbour Postman's Coat",
+   "result_aura": [
+    "EMBER",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-005",
+   "shape": "SCARF",
+   "commission": "CMS-01-02",
+   "ingredients": [
+    "ITM-004",
+    "ITM-028"
+   ],
+   "ingredient_names": [
+    "Sailcloth",
+    "First-Day Harbour Stamp"
+   ],
+   "result": "ITM-055",
+   "result_name": "Postmark Pouch",
+   "result_aura": [
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-006",
+   "shape": "BLEND",
+   "commission": "CMS-01-03",
+   "ingredients": [
+    "ITM-001",
+    "ITM-002"
+   ],
+   "ingredient_names": [
+    "Homespun Linen",
+    "Lambswool"
+   ],
+   "result": "ITM-056",
+   "result_name": "Aviator Twill",
+   "result_aura": [
+    "SKY",
+    "EMBER"
+   ]
+  },
+  {
+   "id": "RCP-007",
+   "shape": "TAILOR",
+   "commission": "CMS-01-03",
+   "ingredients": [
+    "ITM-056",
+    "ITM-015"
+   ],
+   "ingredient_names": [
+    "Aviator Twill",
+    "Leather Cord"
+   ],
+   "result": "ITM-057",
+   "result_name": "Flight Jacket",
+   "result_aura": [
+    "SKY",
+    "EMBER"
+   ]
+  },
+  {
+   "id": "RCP-008",
+   "shape": "ADORN",
+   "commission": "CMS-01-03",
+   "ingredients": [
+    "ITM-014",
+    "ITM-010"
+   ],
+   "ingredient_names": [
+    "Feather Trim",
+    "Ribbon"
+   ],
+   "result": "ITM-058",
+   "result_name": "Windblown Scarf",
+   "result_aura": [
+    "SKY"
+   ]
+  },
+  {
+   "id": "RCP-009",
+   "shape": "BLEND",
+   "commission": "CMS-01-04",
+   "ingredients": [
+    "ITM-003",
+    "ITM-004"
+   ],
+   "ingredient_names": [
+    "Mulberry Silk",
+    "Sailcloth"
+   ],
+   "result": "ITM-059",
+   "result_name": "Garden-Dew Silk",
+   "result_aura": [
+    "BLOOM",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-010",
+   "shape": "TAILOR",
+   "commission": "CMS-01-04",
+   "ingredients": [
+    "ITM-059",
+    "ITM-012"
+   ],
+   "ingredient_names": [
+    "Garden-Dew Silk",
+    "Lace Trim"
+   ],
+   "result": "ITM-060",
+   "result_name": "Market-Day Dress",
+   "result_aura": [
+    "BLOOM",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-011",
+   "shape": "ADORN",
+   "commission": "CMS-01-04",
+   "ingredients": [
+    "ITM-016",
+    "ITM-012"
+   ],
+   "ingredient_names": [
+    "Petal Button",
+    "Lace Trim"
+   ],
+   "result": "ITM-061",
+   "result_name": "Petal Brooch",
+   "result_aura": [
+    "BLOOM"
+   ]
+  },
+  {
+   "id": "RCP-012",
+   "shape": "BLEND",
+   "commission": "CMS-01-05",
+   "ingredients": [
+    "ITM-004",
+    "ITM-001"
+   ],
+   "ingredient_names": [
+    "Sailcloth",
+    "Homespun Linen"
+   ],
+   "result": "ITM-062",
+   "result_name": "Sea-Breeze Cloth",
+   "result_aura": [
+    "SKY",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-013",
+   "shape": "TAILOR",
+   "commission": "CMS-01-05",
+   "ingredients": [
+    "ITM-062",
+    "ITM-013"
+   ],
+   "ingredient_names": [
+    "Sea-Breeze Cloth",
+    "Sail Thread"
+   ],
+   "result": "ITM-063",
+   "result_name": "Ferrywoman's Greatcoat",
+   "result_aura": [
+    "SKY",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-014",
+   "shape": "ADORN",
+   "commission": "CMS-01-05",
+   "ingredients": [
+    "ITM-017",
+    "ITM-014"
+   ],
+   "ingredient_names": [
+    "Pearl Button",
+    "Feather Trim"
+   ],
+   "result": "ITM-064",
+   "result_name": "Gull-Feather Pin",
+   "result_aura": [
+    "SKY",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-015",
+   "shape": "BLEND",
+   "commission": "CMS-01-06",
+   "ingredients": [
+    "ITM-002",
+    "ITM-003"
+   ],
+   "ingredient_names": [
+    "Lambswool",
+    "Mulberry Silk"
+   ],
+   "result": "ITM-065",
+   "result_name": "Hearth-Garden Wool",
+   "result_aura": [
+    "EMBER",
+    "BLOOM"
+   ]
+  },
+  {
+   "id": "RCP-016",
+   "shape": "TAILOR",
+   "commission": "CMS-01-06",
+   "ingredients": [
+    "ITM-065",
+    "ITM-012"
+   ],
+   "ingredient_names": [
+    "Hearth-Garden Wool",
+    "Lace Trim"
+   ],
+   "result": "ITM-066",
+   "result_name": "Lantern-Festival Cape",
+   "result_aura": [
+    "EMBER",
+    "BLOOM"
+   ]
+  },
+  {
+   "id": "RCP-017",
+   "shape": "ADORN",
+   "commission": "CMS-01-06",
+   "ingredients": [
+    "ITM-015",
+    "ITM-014"
+   ],
+   "ingredient_names": [
+    "Leather Cord",
+    "Feather Trim"
+   ],
+   "result": "ITM-067",
+   "result_name": "Flame-Feather Charm",
+   "result_aura": [
+    "SKY",
+    "EMBER"
+   ]
+  },
+  {
+   "id": "RCP-018",
+   "shape": "BLEND",
+   "commission": "CMS-02-01",
+   "ingredients": [
+    "ITM-005",
+    "ITM-002"
+   ],
+   "ingredient_names": [
+    "Opera Satin",
+    "Lambswool"
+   ],
+   "result": "ITM-068",
+   "result_name": "Resonance Satin",
+   "result_aura": [
+    "EMBER",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-019",
+   "shape": "TAILOR",
+   "commission": "CMS-02-01",
+   "ingredients": [
+    "ITM-068",
+    "ITM-015"
+   ],
+   "ingredient_names": [
+    "Resonance Satin",
+    "Leather Cord"
+   ],
+   "result": "ITM-069",
+   "result_name": "Sonata Vest",
+   "result_aura": [
+    "EMBER",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-020",
+   "shape": "SCARF",
+   "commission": "CMS-02-01",
+   "ingredients": [
+    "ITM-005",
+    "ITM-033"
+   ],
+   "ingredient_names": [
+    "Opera Satin",
+    "Teacher's Violin String"
+   ],
+   "result": "ITM-070",
+   "result_name": "Violin-String Sash",
+   "result_aura": [
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-021",
+   "shape": "BLEND",
+   "commission": "CMS-02-02",
+   "ingredients": [
+    "ITM-005",
+    "ITM-003"
+   ],
+   "ingredient_names": [
+    "Opera Satin",
+    "Mulberry Silk"
+   ],
+   "result": "ITM-071",
+   "result_name": "Waltz Satin",
+   "result_aura": [
+    "BLOOM",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-022",
+   "shape": "TAILOR",
+   "commission": "CMS-02-02",
+   "ingredients": [
+    "ITM-071",
+    "ITM-012"
+   ],
+   "ingredient_names": [
+    "Waltz Satin",
+    "Lace Trim"
+   ],
+   "result": "ITM-072",
+   "result_name": "Dancing-Garden Tutu",
+   "result_aura": [
+    "BLOOM",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-023",
+   "shape": "ADORN",
+   "commission": "CMS-02-02",
+   "ingredients": [
+    "ITM-018",
+    "ITM-016"
+   ],
+   "ingredient_names": [
+    "Bow Tie",
+    "Petal Button"
+   ],
+   "result": "ITM-073",
+   "result_name": "Petal-Bow Brooch",
+   "result_aura": [
+    "BLOOM",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-024",
+   "shape": "BLEND",
+   "commission": "CMS-02-03",
+   "ingredients": [
+    "ITM-006",
+    "ITM-005"
+   ],
+   "ingredient_names": [
+    "Midnight Velvet",
+    "Opera Satin"
+   ],
+   "result": "ITM-074",
+   "result_name": "Court Opera Velvet",
+   "result_aura": [
+    "MELODY",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-025",
+   "shape": "TAILOR",
+   "commission": "CMS-02-03",
+   "ingredients": [
+    "ITM-074",
+    "ITM-019"
+   ],
+   "ingredient_names": [
+    "Court Opera Velvet",
+    "Gold Thread"
+   ],
+   "result": "ITM-075",
+   "result_name": "Gilded Stage Gown",
+   "result_aura": [
+    "MELODY",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-026",
+   "shape": "ADORN",
+   "commission": "CMS-02-03",
+   "ingredients": [
+    "ITM-018",
+    "ITM-019"
+   ],
+   "ingredient_names": [
+    "Bow Tie",
+    "Gold Thread"
+   ],
+   "result": "ITM-076",
+   "result_name": "Gilded Bow Brooch",
+   "result_aura": [
+    "MELODY",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-027",
+   "shape": "BLEND",
+   "commission": "CMS-02-04",
+   "ingredients": [
+    "ITM-006",
+    "ITM-002"
+   ],
+   "ingredient_names": [
+    "Midnight Velvet",
+    "Lambswool"
+   ],
+   "result": "ITM-077",
+   "result_name": "Velvet Hearth",
+   "result_aura": [
+    "EMBER",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-028",
+   "shape": "TAILOR",
+   "commission": "CMS-02-04",
+   "ingredients": [
+    "ITM-077",
+    "ITM-019"
+   ],
+   "ingredient_names": [
+    "Velvet Hearth",
+    "Gold Thread"
+   ],
+   "result": "ITM-078",
+   "result_name": "Mayor's Ceremonial Coat",
+   "result_aura": [
+    "EMBER",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-029",
+   "shape": "ADORN",
+   "commission": "CMS-02-04",
+   "ingredients": [
+    "ITM-019",
+    "ITM-021"
+   ],
+   "ingredient_names": [
+    "Gold Thread",
+    "Crest Button"
+   ],
+   "result": "ITM-079",
+   "result_name": "Crest Chain",
+   "result_aura": [
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-030",
+   "shape": "BLEND",
+   "commission": "CMS-02-05",
+   "ingredients": [
+    "ITM-006",
+    "ITM-001"
+   ],
+   "ingredient_names": [
+    "Midnight Velvet",
+    "Homespun Linen"
+   ],
+   "result": "ITM-080",
+   "result_name": "Palace-Sky Velvet",
+   "result_aura": [
+    "SKY",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-031",
+   "shape": "TAILOR",
+   "commission": "CMS-02-05",
+   "ingredients": [
+    "ITM-080",
+    "ITM-021"
+   ],
+   "ingredient_names": [
+    "Palace-Sky Velvet",
+    "Crest Button"
+   ],
+   "result": "ITM-081",
+   "result_name": "Archivist's Heritage Coat",
+   "result_aura": [
+    "SKY",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-032",
+   "shape": "ADORN",
+   "commission": "CMS-02-05",
+   "ingredients": [
+    "ITM-021",
+    "ITM-014"
+   ],
+   "ingredient_names": [
+    "Crest Button",
+    "Feather Trim"
+   ],
+   "result": "ITM-082",
+   "result_name": "Palace-Feather Pin",
+   "result_aura": [
+    "SKY",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-033",
+   "shape": "BLEND",
+   "commission": "CMS-02-06",
+   "ingredients": [
+    "ITM-005",
+    "ITM-001"
+   ],
+   "ingredient_names": [
+    "Opera Satin",
+    "Homespun Linen"
+   ],
+   "result": "ITM-083",
+   "result_name": "Kite-Song Satin",
+   "result_aura": [
+    "SKY",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-034",
+   "shape": "TAILOR",
+   "commission": "CMS-02-06",
+   "ingredients": [
+    "ITM-083",
+    "ITM-018"
+   ],
+   "ingredient_names": [
+    "Kite-Song Satin",
+    "Bow Tie"
+   ],
+   "result": "ITM-084",
+   "result_name": "Choir-Banner Cape",
+   "result_aura": [
+    "SKY",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-035",
+   "shape": "ADORN",
+   "commission": "CMS-02-06",
+   "ingredients": [
+    "ITM-020",
+    "ITM-014"
+   ],
+   "ingredient_names": [
+    "Bell Button",
+    "Feather Trim"
+   ],
+   "result": "ITM-085",
+   "result_name": "Swallow-Bell Pin",
+   "result_aura": [
+    "SKY",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-036",
+   "shape": "BLEND",
+   "commission": "CMS-03-01",
+   "ingredients": [
+    "ITM-007",
+    "ITM-001"
+   ],
+   "ingredient_names": [
+    "Tinker's Twill",
+    "Homespun Linen"
+   ],
+   "result": "ITM-086",
+   "result_name": "Aero Twill",
+   "result_aura": [
+    "SKY",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-037",
+   "shape": "TAILOR",
+   "commission": "CMS-03-01",
+   "ingredients": [
+    "ITM-086",
+    "ITM-022"
+   ],
+   "ingredient_names": [
+    "Aero Twill",
+    "Copper Wire"
+   ],
+   "result": "ITM-087",
+   "result_name": "Little Inventor's Flight Suit",
+   "result_aura": [
+    "SKY",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-038",
+   "shape": "ADORN",
+   "commission": "CMS-03-01",
+   "ingredients": [
+    "ITM-023",
+    "ITM-022"
+   ],
+   "ingredient_names": [
+    "Gear Button",
+    "Copper Wire"
+   ],
+   "result": "ITM-088",
+   "result_name": "Propeller Brooch",
+   "result_aura": [
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-039",
+   "shape": "TAILOR",
+   "commission": "CMS-03-02",
+   "ingredients": [
+    "ITM-008",
+    "ITM-011"
+   ],
+   "ingredient_names": [
+    "Standard-Issue Flannel",
+    "Brass Button"
+   ],
+   "result": "ITM-089",
+   "result_name": "Rekindled Work Apron",
+   "result_aura": [
+    "EMBER"
+   ]
+  },
+  {
+   "id": "RCP-040",
+   "shape": "ADORN",
+   "commission": "CMS-03-02",
+   "ingredients": [
+    "ITM-015",
+    "ITM-016"
+   ],
+   "ingredient_names": [
+    "Leather Cord",
+    "Petal Button"
+   ],
+   "result": "ITM-090",
+   "result_name": "Window-Box Charm",
+   "result_aura": [
+    "EMBER",
+    "BLOOM"
+   ]
+  },
+  {
+   "id": "RCP-041",
+   "shape": "BLEND",
+   "commission": "CMS-03-03",
+   "ingredients": [
+    "ITM-007",
+    "ITM-002"
+   ],
+   "ingredient_names": [
+    "Tinker's Twill",
+    "Lambswool"
+   ],
+   "result": "ITM-091",
+   "result_name": "Copper-Hearth Twill",
+   "result_aura": [
+    "EMBER",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-042",
+   "shape": "TAILOR",
+   "commission": "CMS-03-03",
+   "ingredients": [
+    "ITM-091",
+    "ITM-022"
+   ],
+   "ingredient_names": [
+    "Copper-Hearth Twill",
+    "Copper Wire"
+   ],
+   "result": "ITM-092",
+   "result_name": "Lamplighter's Glow Coat",
+   "result_aura": [
+    "EMBER",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-043",
+   "shape": "ADORN",
+   "commission": "CMS-03-03",
+   "ingredients": [
+    "ITM-011",
+    "ITM-022"
+   ],
+   "ingredient_names": [
+    "Brass Button",
+    "Copper Wire"
+   ],
+   "result": "ITM-093",
+   "result_name": "Ember-Spark Clasp",
+   "result_aura": [
+    "EMBER",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-044",
+   "shape": "TAILOR",
+   "commission": "CMS-03-04",
+   "ingredients": [
+    "ITM-008",
+    "ITM-013"
+   ],
+   "ingredient_names": [
+    "Standard-Issue Flannel",
+    "Sail Thread"
+   ],
+   "result": "ITM-094",
+   "result_name": "Sunday Harbour Coat",
+   "result_aura": [
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-045",
+   "shape": "ADORN",
+   "commission": "CMS-03-04",
+   "ingredients": [
+    "ITM-017",
+    "ITM-023"
+   ],
+   "ingredient_names": [
+    "Pearl Button",
+    "Gear Button"
+   ],
+   "result": "ITM-095",
+   "result_name": "Sunday Ferry Charm",
+   "result_aura": [
+    "TIDE",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-046",
+   "shape": "BLEND",
+   "commission": "CMS-03-05",
+   "ingredients": [
+    "ITM-005",
+    "ITM-004"
+   ],
+   "ingredient_names": [
+    "Opera Satin",
+    "Sailcloth"
+   ],
+   "result": "ITM-096",
+   "result_name": "Sea-Song Satin",
+   "result_aura": [
+    "TIDE",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-047",
+   "shape": "TAILOR",
+   "commission": "CMS-03-05",
+   "ingredients": [
+    "ITM-096",
+    "ITM-018"
+   ],
+   "ingredient_names": [
+    "Sea-Song Satin",
+    "Bow Tie"
+   ],
+   "result": "ITM-097",
+   "result_name": "Harbour Chorister's Dress",
+   "result_aura": [
+    "TIDE",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-048",
+   "shape": "ADORN",
+   "commission": "CMS-03-05",
+   "ingredients": [
+    "ITM-018",
+    "ITM-017"
+   ],
+   "ingredient_names": [
+    "Bow Tie",
+    "Pearl Button"
+   ],
+   "result": "ITM-098",
+   "result_name": "Wave-Bow Brooch",
+   "result_aura": [
+    "TIDE",
+    "MELODY"
+   ]
+  },
+  {
+   "id": "RCP-049",
+   "shape": "BLEND",
+   "commission": "CMS-03-06",
+   "ingredients": [
+    "ITM-006",
+    "ITM-007"
+   ],
+   "ingredient_names": [
+    "Midnight Velvet",
+    "Tinker's Twill"
+   ],
+   "result": "ITM-099",
+   "result_name": "Court-Tinker Velvet",
+   "result_aura": [
+    "CROWN",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-050",
+   "shape": "TAILOR",
+   "commission": "CMS-03-06",
+   "ingredients": [
+    "ITM-099",
+    "ITM-019"
+   ],
+   "ingredient_names": [
+    "Court-Tinker Velvet",
+    "Gold Thread"
+   ],
+   "result": "ITM-100",
+   "result_name": "Reformer's Coat",
+   "result_aura": [
+    "CROWN",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-051",
+   "shape": "ADORN",
+   "commission": "CMS-03-06",
+   "ingredients": [
+    "ITM-021",
+    "ITM-022"
+   ],
+   "ingredient_names": [
+    "Crest Button",
+    "Copper Wire"
+   ],
+   "result": "ITM-101",
+   "result_name": "Crown-Spark Clasp",
+   "result_aura": [
+    "CROWN",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-052",
+   "shape": "BLEND",
+   "commission": "CMS-04-01",
+   "ingredients": [
+    "ITM-001",
+    "ITM-003"
+   ],
+   "ingredient_names": [
+    "Homespun Linen",
+    "Mulberry Silk"
+   ],
+   "result": "ITM-102",
+   "result_name": "Meadow-Sky Silk",
+   "result_aura": [
+    "SKY",
+    "BLOOM"
+   ]
+  },
+  {
+   "id": "RCP-053",
+   "shape": "TAILOR",
+   "commission": "CMS-04-01",
+   "ingredients": [
+    "ITM-102",
+    "ITM-012"
+   ],
+   "ingredient_names": [
+    "Meadow-Sky Silk",
+    "Lace Trim"
+   ],
+   "result": "ITM-103",
+   "result_name": "Schoolteacher's Meadow Coat",
+   "result_aura": [
+    "SKY",
+    "BLOOM"
+   ]
+  },
+  {
+   "id": "RCP-054",
+   "shape": "ADORN",
+   "commission": "CMS-04-01",
+   "ingredients": [
+    "ITM-016",
+    "ITM-013"
+   ],
+   "ingredient_names": [
+    "Petal Button",
+    "Sail Thread"
+   ],
+   "result": "ITM-104",
+   "result_name": "Dew-Petal Pin",
+   "result_aura": [
+    "BLOOM",
+    "TIDE"
+   ]
+  },
+  {
+   "id": "RCP-055",
+   "shape": "BLEND",
+   "commission": "CMS-04-02",
+   "ingredients": [
+    "ITM-006",
+    "ITM-004"
+   ],
+   "ingredient_names": [
+    "Midnight Velvet",
+    "Sailcloth"
+   ],
+   "result": "ITM-105",
+   "result_name": "Fleet Velvet",
+   "result_aura": [
+    "TIDE",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-056",
+   "shape": "TAILOR",
+   "commission": "CMS-04-02",
+   "ingredients": [
+    "ITM-105",
+    "ITM-025"
+   ],
+   "ingredient_names": [
+    "Fleet Velvet",
+    "Heirloom Lace"
+   ],
+   "result": "ITM-106",
+   "result_name": "Admiral's Greatcoat",
+   "result_aura": [
+    "TIDE",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-057",
+   "shape": "ADORN",
+   "commission": "CMS-04-02",
+   "ingredients": [
+    "ITM-019",
+    "ITM-017"
+   ],
+   "ingredient_names": [
+    "Gold Thread",
+    "Pearl Button"
+   ],
+   "result": "ITM-107",
+   "result_name": "Admiral's Clasp",
+   "result_aura": [
+    "TIDE",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-058",
+   "shape": "BLEND",
+   "commission": "CMS-04-03",
+   "ingredients": [
+    "ITM-007",
+    "ITM-004"
+   ],
+   "ingredient_names": [
+    "Tinker's Twill",
+    "Sailcloth"
+   ],
+   "result": "ITM-108",
+   "result_name": "Storm-Spark Twill",
+   "result_aura": [
+    "TIDE",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-059",
+   "shape": "TAILOR",
+   "commission": "CMS-04-03",
+   "ingredients": [
+    "ITM-108",
+    "ITM-026"
+   ],
+   "ingredient_names": [
+    "Storm-Spark Twill",
+    "Star Sequins"
+   ],
+   "result": "ITM-109",
+   "result_name": "Lightkeeper's Storm Coat",
+   "result_aura": [
+    "TIDE",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-060",
+   "shape": "ADORN",
+   "commission": "CMS-04-03",
+   "ingredients": [
+    "ITM-014",
+    "ITM-023"
+   ],
+   "ingredient_names": [
+    "Feather Trim",
+    "Gear Button"
+   ],
+   "result": "ITM-110",
+   "result_name": "Storm-Vane Pin",
+   "result_aura": [
+    "SKY",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-061",
+   "shape": "BLEND",
+   "commission": "CMS-04-04",
+   "ingredients": [
+    "ITM-005",
+    "ITM-007"
+   ],
+   "ingredient_names": [
+    "Opera Satin",
+    "Tinker's Twill"
+   ],
+   "result": "ITM-111",
+   "result_name": "Clockwork Satin",
+   "result_aura": [
+    "MELODY",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-062",
+   "shape": "TAILOR",
+   "commission": "CMS-04-04",
+   "ingredients": [
+    "ITM-111",
+    "ITM-022"
+   ],
+   "ingredient_names": [
+    "Clockwork Satin",
+    "Copper Wire"
+   ],
+   "result": "ITM-112",
+   "result_name": "Music-Box Maker's Coat",
+   "result_aura": [
+    "MELODY",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-063",
+   "shape": "ADORN",
+   "commission": "CMS-04-04",
+   "ingredients": [
+    "ITM-018",
+    "ITM-023"
+   ],
+   "ingredient_names": [
+    "Bow Tie",
+    "Gear Button"
+   ],
+   "result": "ITM-113",
+   "result_name": "Music-Box Bow Pin",
+   "result_aura": [
+    "MELODY",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-064",
+   "shape": "BLEND",
+   "commission": "CMS-04-05",
+   "ingredients": [
+    "ITM-009",
+    "ITM-007"
+   ],
+   "ingredient_names": [
+    "Firefly Tulle",
+    "Tinker's Twill"
+   ],
+   "result": "ITM-114",
+   "result_name": "Firefly Silk",
+   "result_aura": [
+    "BLOOM",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-065",
+   "shape": "TAILOR",
+   "commission": "CMS-04-05",
+   "ingredients": [
+    "ITM-114",
+    "ITM-026"
+   ],
+   "ingredient_names": [
+    "Firefly Silk",
+    "Star Sequins"
+   ],
+   "result": "ITM-115",
+   "result_name": "Firefly Garden Coat",
+   "result_aura": [
+    "BLOOM",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-066",
+   "shape": "ADORN",
+   "commission": "CMS-04-05",
+   "ingredients": [
+    "ITM-016",
+    "ITM-026"
+   ],
+   "ingredient_names": [
+    "Petal Button",
+    "Star Sequins"
+   ],
+   "result": "ITM-116",
+   "result_name": "Firefly Petal Pin",
+   "result_aura": [
+    "BLOOM",
+    "SPARK"
+   ]
+  },
+  {
+   "id": "RCP-067",
+   "shape": "BLEND",
+   "commission": "CMS-04-06",
+   "ingredients": [
+    "ITM-006",
+    "ITM-009"
+   ],
+   "ingredient_names": [
+    "Midnight Velvet",
+    "Firefly Tulle"
+   ],
+   "result": "ITM-117",
+   "result_name": "Coronation Garden Velvet",
+   "result_aura": [
+    "BLOOM",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-068",
+   "shape": "TAILOR",
+   "commission": "CMS-04-06",
+   "ingredients": [
+    "ITM-117",
+    "ITM-025"
+   ],
+   "ingredient_names": [
+    "Coronation Garden Velvet",
+    "Heirloom Lace"
+   ],
+   "result": "ITM-118",
+   "result_name": "Little Isolde's Flower-Crown Dress",
+   "result_aura": [
+    "BLOOM",
+    "CROWN"
+   ]
+  },
+  {
+   "id": "RCP-069",
+   "shape": "ADORN",
+   "commission": "CMS-04-06",
+   "ingredients": [
+    "ITM-025",
+    "ITM-016"
+   ],
+   "ingredient_names": [
+    "Heirloom Lace",
+    "Petal Button"
+   ],
+   "result": "ITM-119",
+   "result_name": "Heirloom-Petal Ribbon",
+   "result_aura": [
+    "BLOOM",
+    "CROWN"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "CH-01",
+   "n": 1,
+   "title": "Grandma's Studio",
+   "district": "Threadneedle Lane",
+   "subtitle": "A dusty attic, a letter, and a thimble that still remembers.",
+   "auras": [
+    "SKY",
+    "EMBER",
+    "BLOOM",
+    "TIDE"
+   ],
+   "first": 1,
+   "last": 6,
+   "mood": "rain-washed morning attic; warm lamp against cool blue glass; dust motes and thread spools"
+  },
+  {
+   "id": "CH-02",
+   "n": 2,
+   "title": "A City of Styles",
+   "district": "Boutique Row",
+   "subtitle": "Three old boutiques, six new voices, one parade.",
+   "auras": [
+    "MELODY",
+    "CROWN"
+   ],
+   "first": 7,
+   "last": 12,
+   "mood": "sunset shopping street with gas lamps, velvet awnings and music drifting from open doors"
+  },
+  {
+   "id": "CH-03",
+   "n": 3,
+   "title": "The Grey Season",
+   "district": "Evenhem Plaza",
+   "subtitle": "The city is fading - and the Grey Loom is humming.",
+   "auras": [
+    "SPARK"
+   ],
+   "first": 13,
+   "last": 18,
+   "mood": "wide grey-stone plaza, standard-issue crates, tall Evenhem tower, one warm lit window overhead"
+  },
+  {
+   "id": "CH-04",
+   "n": 4,
+   "title": "The Last Collection",
+   "district": "Palace Hill & the Attic",
+   "subtitle": "Grandma's final wardrobe - and the dress that started everything.",
+   "auras": [
+    "SKY",
+    "EMBER",
+    "BLOOM",
+    "TIDE",
+    "MELODY",
+    "CROWN",
+    "SPARK"
+   ],
+   "first": 19,
+   "last": 24,
+   "mood": "moonlit attic over palace gardens; a long rack of glowing memory garments; colour returning below"
+  }
+ ],
+ "restorations": [
+  {
+   "id": "RST-01",
+   "name": "The Cutting Room",
+   "gate": 2,
+   "cost": 30,
+   "unlocks": [
+    "Feather Trim",
+    "Leather Cord"
+   ],
+   "effect": "Clears the cutting table, hung patterns and shears; unlocks Feather Trim and Leather Cord.",
+   "room": "cutting room",
+   "detail": "a long oak cutting table with pinned paper patterns, brass shears and chalk"
+  },
+  {
+   "id": "RST-02",
+   "name": "The Button Tin",
+   "gate": 3,
+   "cost": 40,
+   "unlocks": [
+    "Petal Button",
+    "Pearl Button"
+   ],
+   "effect": "Sorts Grandma's button tins onto the wall shelf; unlocks Petal Button and Pearl Button.",
+   "room": "button corner",
+   "detail": "a wall of glass button jars sorted by colour, one tin of carved petal buttons"
+  },
+  {
+   "id": "RST-03",
+   "name": "The Music Room",
+   "gate": 6,
+   "cost": 60,
+   "unlocks": [
+    "Opera Satin",
+    "Bow Tie"
+   ],
+   "effect": "Opens the little conservatory door; unlocks Opera Satin and Bow Tie (Melody).",
+   "room": "music room",
+   "detail": "a small bay with a sewing machine cabinet, sheet-music stand and opera-playbill wall"
+  },
+  {
+   "id": "RST-04",
+   "name": "The Velvet Salon",
+   "gate": 8,
+   "cost": 80,
+   "unlocks": [
+    "Midnight Velvet",
+    "Gold Thread"
+   ],
+   "effect": "Unrolls the bolts of midnight velvet; unlocks Midnight Velvet and Gold Thread (Crown).",
+   "room": "velvet salon",
+   "detail": "a fitting room with a curved settee, tall mirror and deep violet velvet drapes"
+  },
+  {
+   "id": "RST-05",
+   "name": "The Bell Loft",
+   "gate": 9,
+   "cost": 80,
+   "unlocks": [
+    "Bell Button",
+    "Crest Button"
+   ],
+   "effect": "Hangs the old boutique signs and glass bells; unlocks Bell Button and Crest Button.",
+   "room": "bell loft",
+   "detail": "a rafter loft with hanging brass shop-bells, wooden signboards and a skylight"
+  },
+  {
+   "id": "RST-06",
+   "name": "The Button Archive",
+   "gate": 12,
+   "cost": 120,
+   "unlocks": [
+    "Tinker's Twill",
+    "Copper Wire",
+    "Gear Button",
+    "Standard-Issue Flannel",
+    "Standard-Issue Grey Thread"
+   ],
+   "effect": "Opens the hardware drawers and the grey trunk left by Evenhem; unlocks Spark materials and the first grey cloth and thread.",
+   "room": "button archive",
+   "detail": "tall card-catalogue drawers of buttons and gears, a tin trunk stamped with the Evenhem mark"
+  },
+  {
+   "id": "RST-07",
+   "name": "Grandma's Attic",
+   "gate": 18,
+   "cost": 200,
+   "unlocks": [
+    "Firefly Tulle",
+    "Heirloom Lace",
+    "Star Sequins"
+   ],
+   "effect": "Unlocks the attic door to the Last Collection; unlocks Firefly Tulle, Heirloom Lace and Star Sequins.",
+   "room": "attic",
+   "detail": "a moonlit attic with a cedar wardrobe of glowing garments, a skylight and hanging firefly lanterns"
+  }
+ ],
+ "decor": [
+  {
+   "id": "DCR-01",
+   "name": "Lace Window Curtains",
+   "cost": 40
+  },
+  {
+   "id": "DCR-02",
+   "name": "Brass Reading Lamp",
+   "cost": 40
+  },
+  {
+   "id": "DCR-03",
+   "name": "Potted Fern",
+   "cost": 50
+  },
+  {
+   "id": "DCR-04",
+   "name": "Woven Pattern Rug",
+   "cost": 60
+  },
+  {
+   "id": "DCR-05",
+   "name": "Cat Cushion",
+   "cost": 60
+  },
+  {
+   "id": "DCR-06",
+   "name": "Button-Jar Shelf",
+   "cost": 60
+  },
+  {
+   "id": "DCR-07",
+   "name": "Stained-Glass Window",
+   "cost": 80
+  },
+  {
+   "id": "DCR-08",
+   "name": "Little Music Box",
+   "cost": 80
+  },
+  {
+   "id": "DCR-09",
+   "name": "Patchwork Wall Quilt",
+   "cost": 90
+  },
+  {
+   "id": "DCR-10",
+   "name": "Firefly Lanterns",
+   "cost": 100
+  },
+  {
+   "id": "DCR-11",
+   "name": "Gilded Dress Form",
+   "cost": 120
+  },
+  {
+   "id": "DCR-12",
+   "name": "Family Portrait Frame",
+   "cost": 120
+  }
+ ],
+ "economy": {
+  "currency": {
+   "id": "CUR-01",
+   "name": "Sparks",
+   "start": 0,
+   "cap": 9999
+  },
+  "commission_base_by_chapter": {
+   "1": 30,
+   "2": 40,
+   "3": 50,
+   "4": 60
+  },
+  "discovery_bonus": 4,
+  "clean_weave_bonus": 10,
+  "unaided_bonus": 10
+ }
+}
